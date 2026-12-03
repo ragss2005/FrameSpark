@@ -1,0 +1,2154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FrameSpark — Digital Experiences That Move Businesses Forward</title>
+<meta name="description" content="FrameSpark is a digital studio combining web development, content creation and business strategy to help ambitious businesses build, launch and grow.">
+<link rel="canonical" href="https://framespark.studio/">
+<meta property="og:title" content="FrameSpark — Digital Experiences That Move Businesses Forward">
+<meta property="og:description" content="We combine technology, creativity and business strategy to build digital experiences that actually move businesses forward.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=glow6">
+<script>
+  // Prevent theme flash on load
+  (function() {
+    var savedTheme = localStorage.getItem('theme') || 'dark';
+    document.documentElement.setAttribute('data-theme', savedTheme);
+  })();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "FrameSpark",
+  "description": "Digital studio combining web development, content creation and business strategy.",
+  "url": "https://framespark.studio/"
+}
+</script>
+</head>
+<body class="pre-reveal">
+
+<!-- ANIMATED AURORA MESH BACKGROUND -->
+<div class="aurora-bg"></div>
+
+<!-- ANIMATED GRID LINES -->
+<div class="grid-lines"></div>
+
+<!-- CYBER LASER SCANNER BEAM -->
+<div class="cyber-laser-beam"></div>
+
+<!-- FULL-SCREEN BACKGROUND COSMIC CANVAS -->
+<canvas class="bg-cosmic-canvas" id="bgCosmicCanvas"></canvas>
+
+<!-- FLOATING MESH GLOW ORBS -->
+<div class="mesh-orb mesh-orb-1"></div>
+<div class="mesh-orb mesh-orb-2"></div>
+<div class="mesh-orb mesh-orb-3"></div>
+
+<!-- CSS SPARKLE PARTICLES -->
+<div class="sparkle-field">
+  <div class="sparkle"></div><div class="sparkle"></div><div class="sparkle"></div>
+  <div class="sparkle"></div><div class="sparkle"></div><div class="sparkle"></div>
+  <div class="sparkle"></div><div class="sparkle"></div><div class="sparkle"></div>
+  <div class="sparkle"></div><div class="sparkle"></div><div class="sparkle"></div>
+</div>
+
+<!-- DYNAMIC AMBIENT AURA ORBS -->
+<div class="ambient-orb ambient-orb-1"></div>
+<div class="ambient-orb ambient-orb-2"></div>
+
+<!-- INTRO PRELOADER ANIMATION — LUMIO DIGITAL STYLE -->
+<div class="preloader loading" id="preloader" role="status" aria-label="Loading FrameSpark">
+  <canvas class="preloader-particles" id="preloaderParticles"></canvas>
+  <div class="preloader-scanline"></div>
+  <div class="lumio-preloader-card">
+    <span class="card-corner corner-tl"></span>
+    <span class="card-corner corner-tr"></span>
+    <span class="card-corner corner-bl"></span>
+    <span class="card-corner corner-br"></span>
+    <div class="lumio-card-inner">
+      <img src="assets/logo.png?v=2" alt="FrameSpark" class="brand-logo-img lumio-mark-img">
+      <div class="lumio-wordmark-wrap">
+        <span class="lumio-divider"></span>
+        <span class="lumio-wordmark">FRAMESPARK <span class="accent-gold">STUDIO</span></span>
+      </div>
+    </div>
+  </div>
+  <div class="lumio-preloader-bottom">
+    <div class="lumio-progress-track">
+      <div class="lumio-progress-bar" id="loaderBar"></div>
+      <span class="lumio-counter-val"><span id="loaderCount">000</span></span>
+    </div>
+    <p class="lumio-sub-tag">Creative Technology · India → Global</p>
+  </div>
+  <div class="preloader-slide-left" id="preloaderLeft"></div>
+  <div class="preloader-slide-right" id="preloaderRight"></div>
+</div>
+
+<a href="#main" class="skip-link">Skip to content</a>
+
+<!-- GLOW CURSOR (REACT BITS) -->
+<canvas id="glowCursorCanvas" class="glow-cursor__canvas glow-cursor--fullscreen" aria-hidden="true"></canvas>
+
+
+<!-- NAV -->
+<header id="header">
+  <div class="container nav-inner">
+    <a href="#hero" class="logo" aria-label="FrameSpark Home">
+      <img src="assets/logo.png?v=2" alt="FrameSpark Logo" class="brand-logo-img">
+      <div class="brand-text-stacked">
+        <span class="brand-title">FRAMESPARK</span>
+        <span class="brand-sub accent-gold">STUDIO</span>
+      </div>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#position">Position</a>
+      <a href="#engine">Engine</a>
+      <a href="#services">Capabilities</a>
+      <a href="#work">Work</a>
+      <a href="#architecture">Architecture</a>
+      <a href="#lab">Lab</a>
+      <a href="#members">Members</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <button class="sound-toggle" id="soundToggle" title="Toggle Sound Effects (SFX)" data-cursor="SOUND">🔊</button>
+      <button class="cmd-trigger-btn" id="cmdTriggerBtn" title="Open Command Palette (Cmd+K)" data-cursor="SEARCH">
+        <span>⌘K</span>
+      </button>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" data-cursor="THEME">
+        <svg class="moon-icon" viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        <svg class="sun-icon" viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+      </button>
+      <div class="magnetic-wrap">
+        <a href="https://wa.me/918015432653?text=Hi%20FrameSpark%20%E2%80%94%20I'd%20like%20to%20start%20a%20project." target="_blank" rel="noopener noreferrer" class="lumio-btn-cta nav-cta">START A PROJECT ↗</a>
+      </div>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#position">Position</a>
+  <a href="#engine">Engine</a>
+  <a href="#services">Capabilities</a>
+  <a href="#work">Work</a>
+  <a href="#architecture">Architecture</a>
+  <a href="#lab">Lab</a>
+  <a href="#members">Members</a>
+  <a href="#contact">Contact</a>
+  <div class="mobile-menu-social">
+    <a href="https://wa.me/918015432653" target="_blank">WhatsApp</a><a href="mailto:raghunath.n2005@gmail.com">Email</a><a href="#">LinkedIn</a>
+  </div>
+</div>
+
+
+<!-- DIGITAL VERTICAL SCROLL PROGRESS INDICATOR WIDGET -->
+<div class="scroll-progress-widget" id="scrollProgressWidget">
+  <span class="scroll-idx" id="scrollIdx">01</span>
+  <div class="scroll-progress-track"><div class="scroll-progress-bar" id="scrollProgressBar"></div></div>
+  <span class="scroll-total">08</span>
+</div>
+
+<main id="main">
+
+  <!-- HERO — LUMIO STYLE -->
+  <section class="hero lumio-hero" id="hero">
+    <canvas id="spark-canvas"></canvas>
+    <div class="lumio-side-label side-left" data-scramble="true">10.7905° N / 78.7047° E</div>
+    <div class="lumio-side-label side-right" data-scramble="true">UDYAM-TN-27-0117739</div>
+
+    <div class="container hero-inner">
+      <div class="hero-top-bar">
+        <span class="badge-emerald"><span class="pulse-emerald"></span> International Digital Studio</span>
+        <span class="hero-tag-location" data-scramble="true">India → Global</span>
+        <span class="hero-tag-est" data-scramble="true">Est. 2025</span>
+      </div>
+
+      <div class="lumio-hero-display-wrap">
+        <div class="lumio-hero-outline-bg">WE BUILD WHAT</div>
+        <h1 class="lumio-hero-display-title">
+          <span>
+            <span class="hero-word" style="--i:0">WE</span>
+            <span class="hero-word" style="--i:1">BUILD</span>
+            <span class="hero-word" style="--i:2">WHAT</span>
+          </span>
+          <span class="accent-gold-line">
+            <span class="hero-word" style="--i:3">COMES</span>
+            <span class="hero-word next-word-wrap active-line" style="--i:4" id="heroNextWord">NEXT.</span>
+          </span>
+        </h1>
+      </div>
+
+      <div class="hero-desc-row">
+        <p class="hero-sub lumio-hero-sub">Digital experiences, technology and creative systems built for ambitious brands worldwide.</p>
+        <div class="hero-ctas">
+          <div class="magnetic-wrap">
+            <a href="https://wa.me/918015432653?text=Hi%20FrameSpark%20%E2%80%94%20I'd%20like%20to%20start%20a%20project." target="_blank" rel="noopener noreferrer" class="lumio-btn-solid" data-cursor="BUILD">START A PROJECT ↗</a>
+          </div>
+          <div class="magnetic-wrap">
+            <a href="#work" class="lumio-btn-outline" data-cursor="VIEW">VIEW WORK →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4-COLUMN LUMIO STATS GRID -->
+      <div class="lumio-stats-grid">
+        <div class="lumio-stat-card">
+          <div class="stat-num text-emerald" data-scramble="true">12+</div>
+          <div class="stat-label">International Clients</div>
+          <div class="stat-sub">and counting</div>
+        </div>
+        <div class="lumio-stat-card">
+          <div class="stat-num" data-scramble="true">TN</div>
+          <div class="stat-label">Registered In</div>
+          <div class="stat-sub">Tamil Nadu, India</div>
+        </div>
+        <div class="lumio-stat-card">
+          <div class="stat-num" data-scramble="true">2025</div>
+          <div class="stat-label">Established</div>
+          <div class="stat-sub">April 2025</div>
+        </div>
+        <div class="lumio-stat-card">
+          <div class="stat-num" data-scramble="true">∞</div>
+          <div class="stat-label">Scope</div>
+          <div class="stat-sub">Design · Tech · AI</div>
+        </div>
+      </div>
+
+      <div class="hero-nodes" id="heroNodes">
+        <div class="hero-node active" data-msg="We design and build fast, scalable digital products end to end.">
+          <div class="num" data-scramble="true">01</div><div class="label">Build</div>
+        </div>
+        <div class="hero-node" data-msg="We craft brand and content that gives people a reason to pay attention.">
+          <div class="num" data-scramble="true">02</div><div class="label">Create</div>
+        </div>
+        <div class="hero-node" data-msg="We plan the moves that turn a good digital product into a growing business.">
+          <div class="num" data-scramble="true">03</div><div class="label">Grow</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- POSITIONING SECTION — LUMIO STYLE WITH WORD MORPHING -->
+  <section class="lumio-position-section" id="position">
+    <div class="container">
+      <div class="section-tag-row">
+        <span class="idx" data-scramble="true">01</span><span class="rule"></span><span class="label">Position</span>
+      </div>
+      <h2 class="lumio-position-title clip-reveal">We don't just make things look good.</h2>
+      
+      <!-- SIGNATURE ROTATING WORD MORPHING -->
+      <div class="word-morph-title-wrap" style="margin-top:16px; font-family:'Space Grotesk',sans-serif; font-size:clamp(1.4rem, 3.2vw, 2.6rem); font-weight:700;">
+        <span>WE ENGINEER </span>
+        <div class="word-morph-container">
+          <div class="word-morph-wrap" id="wordMorphWrap">
+            <span class="word-morph-item active">DIGITAL PRODUCTS</span>
+            <span class="word-morph-item">AI AGENT SYSTEMS</span>
+            <span class="word-morph-item">CUSTOM PLATFORMS</span>
+            <span class="word-morph-item">DEVELOPER TOOLS</span>
+            <span class="word-morph-item">BRAND EXPERIENCES</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="lumio-position-body-row">
+        <p class="lumio-position-lead text-highlight-reveal">FrameSpark combines design, technology, strategy, marketing and AI to build digital systems and experiences that hold up in the real world.</p>
+      </div>
+
+
+      <div class="lumio-pillars-grid">
+        <div class="lumio-pillar-card">
+          <span class="idx">01</span>
+          <h3 class="pillar-name">Design</h3>
+        </div>
+        <div class="lumio-pillar-card">
+          <span class="idx">02</span>
+          <h3 class="pillar-name">Technology</h3>
+        </div>
+        <div class="lumio-pillar-card">
+          <span class="idx">03</span>
+          <h3 class="pillar-name">Strategy</h3>
+        </div>
+        <div class="lumio-pillar-card">
+          <span class="idx">04</span>
+          <h3 class="pillar-name">Marketing</h3>
+        </div>
+        <div class="lumio-pillar-card">
+          <span class="idx">05</span>
+          <h3 class="pillar-name">AI</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FRAMESPARK ENGINE VISUAL PIPELINE -->
+  <section class="engine-section" id="engine">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">The FrameSpark Engine</div>
+        <h2 style="margin-top:16px;">We don't just build websites. We build <span class="accent-word">Digital Systems.</span></h2>
+        <p class="hero-sub" style="margin-top:14px; max-width:640px;">Our systematic engineering methodology transforms raw ideas into high-performing production products.</p>
+      </div>
+
+      <div class="engine-pipeline reveal" id="enginePipeline">
+        <div class="engine-node active" data-engine-step="1">
+          <span class="engine-node-step">STAGE 01</span>
+          <h4 class="engine-node-title">INPUT</h4>
+          <p class="engine-node-sub">Requirements & Business Vision</p>
+        </div>
+        <span class="engine-arrow">→</span>
+        <div class="engine-node" data-engine-step="2">
+          <span class="engine-node-step">STAGE 02</span>
+          <h4 class="engine-node-title">STRATEGY</h4>
+          <p class="engine-node-sub">Architecture & Scope Mapping</p>
+        </div>
+        <span class="engine-arrow">→</span>
+        <div class="engine-node" data-engine-step="3">
+          <span class="engine-node-step">STAGE 03</span>
+          <h4 class="engine-node-title">DESIGN</h4>
+          <p class="engine-node-sub">UI/UX & Design Tokens</p>
+        </div>
+        <span class="engine-arrow">→</span>
+        <div class="engine-node" data-engine-step="4">
+          <span class="engine-node-step">STAGE 04</span>
+          <h4 class="engine-node-title">ENGINEERING</h4>
+          <p class="engine-node-sub">Frontend, APIs & AI Integration</p>
+        </div>
+        <span class="engine-arrow">→</span>
+        <div class="engine-node" data-engine-step="5">
+          <span class="engine-node-step">STAGE 05</span>
+          <h4 class="engine-node-title">LAUNCH</h4>
+          <p class="engine-node-sub">Deployment & Global CDN</p>
+        </div>
+        <span class="engine-arrow">→</span>
+        <div class="engine-node" data-engine-step="6">
+          <span class="engine-node-step">STAGE 06</span>
+          <h4 class="engine-node-title">GROWTH</h4>
+          <p class="engine-node-sub">Optimization & Iteration</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- TRUST STRIP / LOGO MARQUEE -->
+  <div class="logo-marquee-wrap" aria-hidden="true">
+    <div class="logo-marquee-track">
+      <!-- SVG Brand Logos -->
+      <!-- ACME -->
+      <svg viewBox="0 0 120 30" width="100" height="25"><path d="M22 6l8 16H14l8-16z" fill="none" stroke="currentColor" stroke-width="2.5"/><text x="44" y="21" font-family="'Space Grotesk',sans-serif" font-weight="bold" font-size="16" fill="currentColor">ACME</text></svg>
+      <!-- FINFLOW -->
+      <svg viewBox="0 0 130 30" width="110" height="25"><path d="M12 20c4-8 8-8 12 0s8 8 12 0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><text x="50" y="21" font-family="'Space Grotesk',sans-serif" font-weight="bold" font-size="15" fill="currentColor">FINFLOW</text></svg>
+      <!-- GLOBEX -->
+      <svg viewBox="0 0 130 30" width="110" height="25"><circle cx="20" cy="15" r="8" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="20" cy="15" r="4" fill="currentColor"/><text x="42" y="21" font-family="'Space Grotesk',sans-serif" font-weight="bold" font-size="15" fill="currentColor">GLOBEX</text></svg>
+      <!-- INITECH -->
+      <svg viewBox="0 0 125 30" width="105" height="25"><path d="M10 8h20v4H10v-4zm5 10h15v4H15v-4z" fill="currentColor"/><text x="46" y="21" font-family="'Space Grotesk',sans-serif" font-weight="bold" font-size="15" fill="currentColor">INITECH</text></svg>
+      <!-- SPARK -->
+      <svg viewBox="0 0 120 30" width="100" height="25"><path d="M18 5l3 7 7 1-5 5 1 7-6-4-6 4 1-7-5-5 7-1z" fill="currentColor"/><text x="40" y="21" font-family="'Space Grotesk',sans-serif" font-weight="bold" font-size="16" fill="currentColor">SPARK</text></svg>
+      
+      <!-- Duplicate set for infinite loop scroll -->
+      <svg viewBox="0 0 120 30" width="100" height="25"><path d="M22 6l8 16H14l8-16z" fill="none" stroke="currentColor" stroke-width="2.5"/><text x="44" y="21" font-family="'Space Grotesk',sans-serif" font-weight="bold" font-size="16" fill="currentColor">ACME</text></svg>
+      <svg viewBox="0 0 130 30" width="110" height="25"><path d="M12 20c4-8 8-8 12 0s8 8 12 0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><text x="50" y="21" font-family="'Space Grotesk',sans-serif" font-weight="bold" font-size="15" fill="currentColor">FINFLOW</text></svg>
+      <svg viewBox="0 0 130 30" width="110" height="25"><circle cx="20" cy="15" r="8" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="20" cy="15" r="4" fill="currentColor"/><text x="42" y="21" font-family="'Space Grotesk',sans-serif" font-weight="bold" font-size="15" fill="currentColor">GLOBEX</text></svg>
+      <svg viewBox="0 0 125 30" width="105" height="25"><path d="M10 8h20v4H10v-4zm5 10h15v4H15v-4z" fill="currentColor"/><text x="46" y="21" font-family="'Space Grotesk',sans-serif" font-weight="bold" font-size="15" fill="currentColor">INITECH</text></svg>
+      <svg viewBox="0 0 120 30" width="100" height="25"><path d="M18 5l3 7 7 1-5 5 1 7-6-4-6 4 1-7-5-5 7-1z" fill="currentColor"/><text x="40" y="21" font-family="'Space Grotesk',sans-serif" font-weight="bold" font-size="16" fill="currentColor">SPARK</text></svg>
+    </div>
+  </div>
+
+  <!-- SERVICES 2.0 -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">Services & Capabilities</div>
+        <h2 style="margin-top:16px;">Systematic capabilities for modern products.</h2>
+        <p>Six engineering & creative pillars — working seamlessly to engineer digital experiences end-to-end.</p>
+      </div>
+    </div>
+
+    <div class="container">
+      <!-- 01 DIGITAL PRODUCTS -->
+      <div class="service-panel open" data-panel="1">
+        <div class="service-head">
+          <div class="service-left">
+            <span class="service-num">01</span>
+            <h3 class="service-title">Digital Products</h3>
+            <span class="service-tag">Websites & Custom Platforms</span>
+          </div>
+          <span class="service-toggle" aria-hidden="true">+</span>
+        </div>
+        <div class="service-body">
+          <div class="service-body-inner">
+            <div>
+              <p class="service-desc">Websites, SaaS platforms, executive dashboards and high-conversion web applications engineered for scale.</p>
+              <ul class="service-list">
+                <li>Websites & Landing Pages</li><li>SaaS Products & Dashboards</li>
+                <li>Custom Web Applications</li><li>E-commerce Platforms</li>
+                <li>CMS & Headless Platforms</li><li>Performance Optimization</li>
+              </ul>
+              <a href="#contact" class="service-explore">Build a Digital Product →</a>
+            </div>
+            <div class="service-visual"><span class="glyph">&lt;/&gt; SYSTEM_BUILD</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 02 AI & AUTOMATION -->
+      <div class="service-panel" data-panel="2">
+        <div class="service-head">
+          <div class="service-left">
+            <span class="service-num">02</span>
+            <h3 class="service-title">AI & Automation</h3>
+            <span class="service-tag">Intelligent Agents & Workflows</span>
+          </div>
+          <span class="service-toggle" aria-hidden="true">+</span>
+        </div>
+        <div class="service-body">
+          <div class="service-body-inner">
+            <div>
+              <p class="service-desc">AI agents, custom LLM pipelines, intelligent automation and machine learning solutions integrated into business operations.</p>
+              <ul class="service-list">
+                <li>Custom AI Agents & Bots</li><li>LLM Context Routing</li>
+                <li>Automated Business Pipelines</li><li>Computer Vision Integrations</li>
+                <li>Data Processing & Analysis</li><li>Conversational Interfaces</li>
+              </ul>
+              <a href="#contact" class="service-explore">Deploy AI Solutions →</a>
+            </div>
+            <div class="service-visual"><span class="glyph">🤖 AI_PIPELINE</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 03 ENGINEERING -->
+      <div class="service-panel" data-panel="3">
+        <div class="service-head">
+          <div class="service-left">
+            <span class="service-num">03</span>
+            <h3 class="service-title">Engineering</h3>
+            <span class="service-tag">Full-Stack & Cloud Infrastructure</span>
+          </div>
+          <span class="service-toggle" aria-hidden="true">+</span>
+        </div>
+        <div class="service-body">
+          <div class="service-body-inner">
+            <div>
+              <p class="service-desc">Robust frontend architectures, REST/GraphQL APIs, relational databases and auto-scaling cloud deployments.</p>
+              <ul class="service-list">
+                <li>Frontend React / Next.js</li><li>Node.js / Python Microservices</li>
+                <li>PostgreSQL & Supabase Architecture</li><li>Cloud AWS / Vercel Infra</li>
+                <li>Security & API Auth</li><li>CI/CD & DevOps Pipeline</li>
+              </ul>
+              <a href="#contact" class="service-explore">Explore Technical Stack →</a>
+            </div>
+            <div class="service-visual"><span class="glyph">⚡ CLOUD_ENGINE</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 04 BRAND & CONTENT -->
+      <div class="service-panel" data-panel="4">
+        <div class="service-head">
+          <div class="service-left">
+            <span class="service-num">04</span>
+            <h3 class="service-title">Brand & Content</h3>
+            <span class="service-tag">Visual Systems & Campaigns</span>
+          </div>
+          <span class="service-toggle" aria-hidden="true">+</span>
+        </div>
+        <div class="service-body">
+          <div class="service-body-inner">
+            <div>
+              <p class="service-desc">Complete visual identities, design tokens, short-form video campaigns and digital storytelling that resonates.</p>
+              <ul class="service-list">
+                <li>Brand Identity Systems</li><li>Motion Graphics & Video</li>
+                <li>Design Tokens & Systems</li><li>Product Visuals & Reels</li>
+                <li>Digital Storytelling</li><li>Campaign Assets</li>
+              </ul>
+              <a href="#contact" class="service-explore">Elevate Your Brand →</a>
+            </div>
+            <div class="service-visual"><span class="glyph">◐ BRAND_SYSTEM</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 05 STRATEGY -->
+      <div class="service-panel" data-panel="5">
+        <div class="service-head">
+          <div class="service-left">
+            <span class="service-num">05</span>
+            <h3 class="service-title">Strategy</h3>
+            <span class="service-tag">Product & Digital Growth</span>
+          </div>
+          <span class="service-toggle" aria-hidden="true">+</span>
+        </div>
+        <div class="service-body">
+          <div class="service-body-inner">
+            <div>
+              <p class="service-desc">Product positioning, technical discovery, customer conversion funnels and digital transformation planning.</p>
+              <ul class="service-list">
+                <li>Product Roadmapping</li><li>Market & UX Discovery</li>
+                <li>Conversion Rate Optimization</li><li>Funnel Architecture</li>
+                <li>Technical Audits</li><li>Growth Planning</li>
+              </ul>
+              <a href="#contact" class="service-explore">Plan Your Strategy →</a>
+            </div>
+            <div class="service-visual"><span class="glyph">↗ GROWTH_PLAN</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 06 EXPERIMENTAL -->
+      <div class="service-panel" data-panel="6">
+        <div class="service-head">
+          <div class="service-left">
+            <span class="service-num">06</span>
+            <h3 class="service-title">Experimental</h3>
+            <span class="service-tag">R&D & Prototypes</span>
+          </div>
+          <span class="service-toggle" aria-hidden="true">+</span>
+        </div>
+        <div class="service-body">
+          <div class="service-body-inner">
+            <div>
+              <p class="service-desc">Emerging technologies, rapid functional prototypes, WebGL shaders, audio synthesizers and experimental interfaces.</p>
+              <ul class="service-list">
+                <li>WebGL 3D Experiences</li><li>Web Audio SFX Synths</li>
+                <li>Generative UI Prototypes</li><li>Custom Developer Tools</li>
+                <li>R&D Micro-Apps</li><li>Hardware/IoT Dashboards</li>
+              </ul>
+              <a href="#lab" class="service-explore">View FrameSpark Lab →</a>
+            </div>
+            <div class="service-visual"><span class="glyph">🧪 LAB_PROTOTYPE</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT WE ACTUALLY BUILD (ECOSYSTEM GRID) -->
+  <section class="build-ecosystem-section" id="build-ecosystem">
+    <div class="container">
+      <div class="section-head reveal" style="text-align:center;">
+        <div class="eyebrow">Interactive Ecosystem</div>
+        <h2 style="margin-top:16px;">What we actually <span class="accent-word">Build.</span></h2>
+        <p class="hero-sub" style="margin-top:14px; max-width:640px; margin-left:auto; margin-right:auto;">Explore real categories of digital products and systems engineered inside our studio.</p>
+      </div>
+
+      <div class="ecosystem-grid reveal" id="ecosystemGrid">
+        <div class="ecosystem-card">
+          <div>
+            <span class="ecosystem-icon">🤖</span>
+            <h3 class="ecosystem-card-title">AI Agents</h3>
+            <p class="ecosystem-card-desc">Autonomous intelligent agents capable of customer routing, lead qualification, and task execution.</p>
+          </div>
+          <div class="ecosystem-tags">
+            <span class="ecosystem-tag">LLM</span><span class="ecosystem-tag">Python</span><span class="ecosystem-tag">API</span>
+          </div>
+        </div>
+
+        <div class="ecosystem-card">
+          <div>
+            <span class="ecosystem-icon">⚡</span>
+            <h3 class="ecosystem-card-title">SaaS Platforms</h3>
+            <p class="ecosystem-card-desc">Multi-tenant web platforms built for speed, secure authentication, subscription billing, and scale.</p>
+          </div>
+          <div class="ecosystem-tags">
+            <span class="ecosystem-tag">Next.js</span><span class="ecosystem-tag">PostgreSQL</span><span class="ecosystem-tag">Stripe</span>
+          </div>
+        </div>
+
+        <div class="ecosystem-card">
+          <div>
+            <span class="ecosystem-icon">💻</span>
+            <h3 class="ecosystem-card-title">Web Applications</h3>
+            <p class="ecosystem-card-desc">Dynamic single-page and progressive web applications engineered with component architecture.</p>
+          </div>
+          <div class="ecosystem-tags">
+            <span class="ecosystem-tag">React</span><span class="ecosystem-tag">TypeScript</span><span class="ecosystem-tag">Tailwind</span>
+          </div>
+        </div>
+
+        <div class="ecosystem-card">
+          <div>
+            <span class="ecosystem-icon">📱</span>
+            <h3 class="ecosystem-card-title">Mobile Applications</h3>
+            <p class="ecosystem-card-desc">Cross-platform mobile products delivering native feel, push notifications, and offline capability.</p>
+          </div>
+          <div class="ecosystem-tags">
+            <span class="ecosystem-tag">React Native</span><span class="ecosystem-tag">iOS</span><span class="ecosystem-tag">Android</span>
+          </div>
+        </div>
+
+        <div class="ecosystem-card">
+          <div>
+            <span class="ecosystem-icon">🛠️</span>
+            <h3 class="ecosystem-card-title">Developer Tools</h3>
+            <p class="ecosystem-card-desc">Custom CLI tools, SDK packages, and internal automation scripts for engineering workflows.</p>
+          </div>
+          <div class="ecosystem-tags">
+            <span class="ecosystem-tag">Node.js</span><span class="ecosystem-tag">TypeScript</span><span class="ecosystem-tag">CLI</span>
+          </div>
+        </div>
+
+        <div class="ecosystem-card">
+          <div>
+            <span class="ecosystem-icon">🔄</span>
+            <h3 class="ecosystem-card-title">Automation Systems</h3>
+            <p class="ecosystem-card-desc">Workflow automation pipelines connecting CRM, email, accounting, and internal databases.</p>
+          </div>
+          <div class="ecosystem-tags">
+            <span class="ecosystem-tag">Webhooks</span><span class="ecosystem-tag">Zapier</span><span class="ecosystem-tag">Python</span>
+          </div>
+        </div>
+
+        <div class="ecosystem-card">
+          <div>
+            <span class="ecosystem-icon">📊</span>
+            <h3 class="ecosystem-card-title">Dashboards & Analytics</h3>
+            <p class="ecosystem-card-desc">Real-time data visualization dashboards showing business KPIs, user activity, and telemetries.</p>
+          </div>
+          <div class="ecosystem-tags">
+            <span class="ecosystem-tag">Chart.js</span><span class="ecosystem-tag">Recharts</span><span class="ecosystem-tag">SQL</span>
+          </div>
+        </div>
+
+        <div class="ecosystem-card">
+          <div>
+            <span class="ecosystem-icon">🛍️</span>
+            <h3 class="ecosystem-card-title">E-commerce Platforms</h3>
+            <p class="ecosystem-card-desc">Custom storefronts optimized for sub-second page loads, conversion funnels, and checkout.</p>
+          </div>
+          <div class="ecosystem-tags">
+            <span class="ecosystem-tag">Shopify API</span><span class="ecosystem-tag">Headless</span><span class="ecosystem-tag">Next.js</span>
+          </div>
+        </div>
+
+        <div class="ecosystem-card">
+          <div>
+            <span class="ecosystem-icon">🏢</span>
+            <h3 class="ecosystem-card-title">Internal Business Systems</h3>
+            <p class="ecosystem-card-desc">Custom ERPs, inventory management tools, and team portals replacing legacy spreadsheets.</p>
+          </div>
+          <div class="ecosystem-tags">
+            <span class="ecosystem-tag">Supabase</span><span class="ecosystem-tag">React</span><span class="ecosystem-tag">REST API</span>
+          </div>
+        </div>
+
+        <div class="ecosystem-card">
+          <div>
+            <span class="ecosystem-icon">🧠</span>
+            <h3 class="ecosystem-card-title">AI-Powered Products</h3>
+            <p class="ecosystem-card-desc">Generative AI tools, intelligent document processing, and smart recommendation engines.</p>
+          </div>
+          <div class="ecosystem-tags">
+            <span class="ecosystem-tag">OpenAI</span><span class="ecosystem-tag">Vector DB</span><span class="ecosystem-tag">LangChain</span>
+          </div>
+        </div>
+
+        <div class="ecosystem-card">
+          <div>
+            <span class="ecosystem-icon">🌐</span>
+            <h3 class="ecosystem-card-title">Brand Websites</h3>
+            <p class="ecosystem-card-desc">High-craft marketing websites featuring motion design, 3D graphics, and storytelling.</p>
+          </div>
+          <div class="ecosystem-tags">
+            <span class="ecosystem-tag">HTML5</span><span class="ecosystem-tag">CSS3</span><span class="ecosystem-tag">WebGL</span>
+          </div>
+        </div>
+
+        <div class="ecosystem-card">
+          <div>
+            <span class="ecosystem-icon">🎮</span>
+            <h3 class="ecosystem-card-title">Interactive Experiences</h3>
+            <p class="ecosystem-card-desc">Immersive WebGL canvas sites, audio visualizers, and experimental micro-sites.</p>
+          </div>
+          <div class="ecosystem-tags">
+            <span class="ecosystem-tag">Three.js</span><span class="ecosystem-tag">Canvas</span><span class="ecosystem-tag">Web Audio</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECH STACK BUILDER WIZARD -->
+  <section class="tech-builder-section" id="tech-builder">
+    <div class="container">
+      <div class="section-head reveal" style="text-align:center;">
+        <div class="eyebrow">Interactive Scope Wizard</div>
+        <h2 style="margin-top:16px;">Build your custom <span class="accent-word">Tech Stack.</span></h2>
+        <p class="hero-sub" style="margin-top:14px; max-width:620px; margin-left:auto; margin-right:auto;">Click components below to assemble your project architecture and calculate sprint duration.</p>
+      </div>
+
+      <div class="stack-grid reveal" id="stackGrid">
+        <div class="stack-item selected" data-stack-name="Next.js / React" data-sprint="1">
+          <span class="stack-icon">⚛️</span><span class="stack-name">Next.js / React</span>
+        </div>
+        <div class="stack-item selected" data-stack-name="Vanilla Modern CSS" data-sprint="0.5">
+          <span class="stack-icon">🎨</span><span class="stack-name">Vanilla CSS / Variables</span>
+        </div>
+        <div class="stack-item" data-stack-name="WebGL 3D / Canvas" data-sprint="1">
+          <span class="stack-icon">🌌</span><span class="stack-name">WebGL 3D / Canvas</span>
+        </div>
+        <div class="stack-item" data-stack-name="Supabase / PostgreSQL" data-sprint="1">
+          <span class="stack-icon">⚡</span><span class="stack-name">Supabase / Database</span>
+        </div>
+        <div class="stack-item selected" data-stack-name="Web3Forms API" data-sprint="0.5">
+          <span class="stack-icon">✉️</span><span class="stack-name">Web3Forms Lead API</span>
+        </div>
+        <div class="stack-item" data-stack-name="Figma Design Tokens" data-sprint="1">
+          <span class="stack-icon">📐</span><span class="stack-name">Figma System Tokens</span>
+        </div>
+        <div class="stack-item" data-stack-name="SEO & Analytics" data-sprint="0.5">
+          <span class="stack-icon">📊</span><span class="stack-name">SEO & GA4 Tracking</span>
+        </div>
+        <div class="stack-item" data-stack-name="Web Audio SFX Engine" data-sprint="0.5">
+          <span class="stack-icon">🔊</span><span class="stack-name">Web Audio SFX Synth</span>
+        </div>
+      </div>
+
+      <div class="stack-blueprint reveal">
+        <div>
+          <span class="mono" style="font-size:11px; color:var(--text-3); text-transform:uppercase;">Assembled Architecture</span>
+          <div style="font-family:'Syne',sans-serif; font-size:18px; font-weight:700; color:var(--text); margin-top:4px;" id="blueprintStackText">Next.js + Vanilla CSS + Web3Forms API</div>
+        </div>
+        <div style="text-align:right;">
+          <span class="mono" style="font-size:11px; color:var(--text-3); text-transform:uppercase;">Estimated Duration</span>
+          <div style="font-family:'Space Grotesk',sans-serif; font-size:24px; font-weight:800; color:var(--accent);" id="blueprintSprintText">2.0 Sprints (approx 2 Weeks)</div>
+        </div>
+        <a href="#contact" class="btn-primary" id="stackApplyBtn">Apply Stack to Project Request →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section class="work" id="work">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>Work that speaks for itself.</h2>
+        <p>Proof of process. Click a project to read the detailed breakdown.</p>
+      </div>
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="branding">Branding</button>
+        <button class="filter-btn" data-filter="content">Content</button>
+        <button class="filter-btn" data-filter="strategy">Strategy</button>
+      </div>
+
+      <div class="project reveal" data-cat="web">
+        <a href="https://megathon-flame.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-media" style="background: url('assets/megathon.jpg') center/cover no-repeat;" data-cursor="VISIT">
+          <span class="ph-label">[ Live Arena Platform ]</span>
+        </a>
+        <div class="project-info">
+          <span class="project-cat">Web · Platform</span>
+          <h3 class="project-name"><a href="https://megathon-flame.vercel.app/" target="_blank" rel="noopener noreferrer">Megathon // Yuva’26 Platform ↗</a></h3>
+          <p class="project-desc">A futuristic 36-hour arena hackathon platform engineered for SRM Institute of Science and Technology, featuring cyber HUD telemetry, real-time track matrix, hacker pass ticketing, and interactive protocol terminals.</p>
+          <div class="project-meta"><span>Web Dev</span><span>Interactive HUD</span><span>Hackathon</span></div>
+          <div style="display:flex; gap:20px; align-items:center; flex-wrap:wrap;">
+            <a href="https://megathon-flame.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link" style="color:var(--accent); border-color:var(--accent); font-weight:600;">View Live Platform ↗</a>
+            <a href="case-studies/megathon.html" class="project-link" style="color:var(--text-2);">Case Study →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project reveal" data-cat="branding content">
+        <a href="case-studies/northline.html" class="project-media" style="background: url('assets/northline.jpg') center/cover no-repeat;">
+          <span class="ph-label">[ Brand System ]</span>
+        </a>
+        <div class="project-info">
+          <span class="project-cat">Branding · Content</span>
+          <h3 class="project-name"><a href="case-studies/northline.html">Concept — Northline Identity</a></h3>
+          <p class="project-desc">A complete corporate visual framework: typography, stationery, tone guide, and social content templates.</p>
+          <div class="project-meta"><span>Branding</span><span>Content</span><span>Guidelines</span></div>
+          <a href="case-studies/northline.html" class="project-link">View Case Study →</a>
+        </div>
+      </div>
+
+      <div class="project reveal" data-cat="strategy web">
+        <a href="case-studies/fieldwork.html" class="project-media" style="background: url('assets/fieldwork.jpg') center/cover no-repeat;">
+          <span class="ph-label">[ Web Optimization ]</span>
+        </a>
+        <div class="project-info">
+          <span class="project-cat">Strategy · Web</span>
+          <h3 class="project-name"><a href="case-studies/fieldwork.html">Concept — Fieldwork Growth Sprint</a></h3>
+          <p class="project-desc">A tactical user flow restructure and front-end rebuild that optimized page speeds and increased funnel signups.</p>
+          <div class="project-meta"><span>Strategy</span><span>Development</span><span>SEO</span></div>
+          <a href="case-studies/fieldwork.html" class="project-link">View Case Study →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE SYSTEM ARCHITECTURE (HOW IT WORKS) -->
+  <section class="arch-section" id="architecture">
+    <div class="container">
+      <div class="section-head reveal" style="text-align:center;">
+        <div class="eyebrow">Technical Credibility</div>
+        <h2 style="margin-top:16px;">How our digital products <span class="accent-word">Work.</span></h2>
+        <p class="hero-sub" style="margin-top:14px; max-width:640px; margin-left:auto; margin-right:auto;">Click any architectural layer to inspect how data flows through FrameSpark engineered systems.</p>
+      </div>
+
+      <div class="arch-flow-wrap reveal" id="archFlowWrap">
+        <div class="arch-node active" data-arch-title="Client Browser / User Interface" data-arch-desc="High-performance responsive UI rendered using semantic HTML, CSS variables, and zero blocking scripts." data-arch-tech="HTML5 · Vanilla CSS · React/Next.js">
+          <div class="arch-node-icon">👤</div>
+          <div class="arch-node-name">USER / CLIENT</div>
+          <div class="arch-node-tech">Layer 01</div>
+        </div>
+
+        <div class="arch-node" data-arch-title="Global Edge CDN & DNS Routing" data-arch-desc="Sub-second content delivery network with automated SSL termination and DDoS mitigation." data-arch-tech="Vercel Edge · Cloudflare · AWS CloudFront">
+          <div class="arch-node-icon">🌐</div>
+          <div class="arch-node-name">EDGE CDN</div>
+          <div class="arch-node-tech">Layer 02</div>
+        </div>
+
+        <div class="arch-node" data-arch-title="Frontend State & API Gateway" data-arch-desc="Secure HTTPS REST & WebSocket communication routing client requests to application microservices." data-arch-tech="REST API · GraphQL · Web3Forms">
+          <div class="arch-node-icon">⚡</div>
+          <div class="arch-node-name">API GATEWAY</div>
+          <div class="arch-node-tech">Layer 03</div>
+        </div>
+
+        <div class="arch-node" data-arch-title="Backend Logic & Microservices" data-arch-desc="Scalable serverless functions and event-driven microservices handling business logic and transactions." data-arch-tech="Node.js · Python · Express · FastAPI">
+          <div class="arch-node-icon">⚙️</div>
+          <div class="arch-node-name">BACKEND ENGINE</div>
+          <div class="arch-node-tech">Layer 04</div>
+        </div>
+
+        <div class="arch-node" data-arch-title="Database & Data Storage" data-arch-desc="ACID-compliant relational storage, real-time subscriptions, and vector database embeddings." data-arch-tech="PostgreSQL · Supabase · Redis">
+          <div class="arch-node-icon">💾</div>
+          <div class="arch-node-name">DATABASE</div>
+          <div class="arch-node-tech">Layer 05</div>
+        </div>
+
+        <div class="arch-node" data-arch-title="AI Intelligence & Automation" data-arch-desc="Integrated LLMs, vector search, automated lead qualification, and machine learning pipelines." data-arch-tech="OpenAI · Sparky 2.0 Engine · LangChain">
+          <div class="arch-node-icon">🤖</div>
+          <div class="arch-node-name">AI / SERVICES</div>
+          <div class="arch-node-tech">Layer 06</div>
+        </div>
+      </div>
+
+      <div class="arch-inspect-panel reveal" id="archInspectPanel">
+        <div>
+          <span class="mono" style="font-size:11px; color:var(--accent); text-transform:uppercase; letter-spacing:0.1em;">Inspecting Component Node</span>
+          <h3 style="font-size:18px; color:var(--text); margin-top:4px;" id="archInspectTitle">Client Browser / User Interface</h3>
+          <p style="font-size:13px; color:var(--text-2); margin-top:6px;" id="archInspectDesc">High-performance responsive UI rendered using semantic HTML, CSS variables, and zero blocking scripts.</p>
+        </div>
+        <div style="text-align:right;">
+          <span class="mono" style="font-size:11px; color:var(--text-3); text-transform:uppercase;">Tech Stack</span>
+          <div style="font-family:'JetBrains Mono',monospace; font-size:13px; color:var(--accent); font-weight:600; margin-top:4px;" id="archInspectTech">HTML5 · Vanilla CSS · React/Next.js</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE FRAMESPARK LAB (R&D SHOCKCASE) -->
+  <section class="lab-section" id="lab">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">R&D & Experiments</div>
+        <h2 style="margin-top:16px;">The FrameSpark <span class="accent-word">Lab.</span></h2>
+        <p class="hero-sub" style="margin-top:14px; max-width:640px;">Where our engineers prototype emerging technologies, generative tools, and unconventional digital experiences.</p>
+      </div>
+
+      <div class="lab-grid reveal">
+        <div class="lab-card">
+          <span class="lab-badge">Active Prototype</span>
+          <h3 class="lab-title">Sparky 2.0 Onboarding Engine</h3>
+          <p class="lab-desc">Conversational LLM onboarding assistant providing real-time project complexity estimates and snapshot breakdowns.</p>
+          <div class="lab-meta">
+            <span>Category: AI & Automation</span>
+            <span>Status: v2.4 Live</span>
+          </div>
+        </div>
+
+        <div class="lab-card">
+          <span class="lab-badge">Experimental</span>
+          <h3 class="lab-title">Web Audio SFX Synthesizer</h3>
+          <p class="lab-desc">Zero-dependency Web Audio API sound generator providing subtle tactile audio feedback on user interactions.</p>
+          <div class="lab-meta">
+            <span>Category: Creative Tech</span>
+            <span>Status: Shipped</span>
+          </div>
+        </div>
+
+        <div class="lab-card">
+          <span class="lab-badge">Prototype</span>
+          <h3 class="lab-title">3D WebGL Cosmic Mesh</h3>
+          <p class="lab-desc">Dynamic particle mesh canvas with interactive mouse-repulsion physics rendered at 60 FPS.</p>
+          <div class="lab-meta">
+            <span>Category: Graphics & WebGL</span>
+            <span>Status: Active</span>
+          </div>
+        </div>
+
+        <div class="lab-card">
+          <span class="lab-badge">R&D Research</span>
+          <h3 class="lab-title">Dynamic Scope & Sprint Engine</h3>
+          <p class="lab-desc">Algorithmic project duration & pricing calculator mapping tech stack selections directly into sprint proposals.</p>
+          <div class="lab-meta">
+            <span>Category: Developer Tools</span>
+            <span>Status: Production</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- BEFORE / AFTER REDESIGN SPLIT SLIDER -->
+  <section class="ba-section" id="before-after">
+    <div class="container">
+      <div class="section-head reveal" style="text-align:center;">
+        <div class="eyebrow">Redesign Transformation</div>
+        <h2 style="margin-top:16px;">Drag to see the <span class="accent-word">FrameSpark Effect.</span></h2>
+        <p class="hero-sub" style="margin-top:14px; max-width:620px; margin-left:auto; margin-right:auto;">Slide left and right to compare a cluttered legacy website against our streamlined, high-conversion visual architecture.</p>
+      </div>
+
+      <div class="ba-container reveal" id="baContainer">
+        <span class="ba-badge before-tag">BEFORE: Legacy Site (0.8% Conv)</span>
+        <span class="ba-badge after-tag">AFTER: FrameSpark (2.4% Conv)</span>
+
+        <div class="ba-layer ba-before">
+          <h3 style="font-size:24px; color:#ef4444; margin-bottom:12px;">❌ Cluttered Legacy Site</h3>
+          <p style="max-width:400px;">Slow 4.8s page load, confused visual hierarchy, generic blue templates, and buried call-to-action buttons leading to drop-offs.</p>
+          <div style="margin-top:20px; font-family:'JetBrains Mono',monospace; font-size:12px; color:#ef4444;">• Conversion Rate: 0.8% | Bounce: 68%</div>
+        </div>
+
+        <div class="ba-layer ba-after" id="baAfterLayer">
+          <h3 style="font-size:24px; color:#00e676; margin-bottom:12px;">⚡ FrameSpark High-Conversion UI</h3>
+          <p style="max-width:400px; color:#e4e4e7;">Sub-second 0.4s load speed, dynamic dark glassmorphism, laser-focused messaging, and interactive lead calculators.</p>
+          <div style="margin-top:20px; font-family:'JetBrains Mono',monospace; font-size:12px; color:#00e676;">• Conversion Rate: 2.4% (+200% Lift) | Bounce: 24%</div>
+        </div>
+
+        <div class="ba-handle" id="baHandle"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process" id="process">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>From idea to impact.</h2>
+        <p>A real, ordered sequence — each stage depends on what came before it.</p>
+      </div>
+
+      <div class="process-list" id="processList">
+        <div class="process-rail"><div class="process-rail-fill" id="railFill"></div></div>
+
+        <div class="process-step active" data-step>
+          <div class="process-dot"></div>
+          <div class="process-step-inner">
+            <div><span class="process-num">01</span><h3 class="process-title">Discover</h3></div>
+            <p class="process-desc">Understand the business, audience and problem before anything is designed.</p>
+          </div>
+        </div>
+        <div class="process-step" data-step>
+          <div class="process-dot"></div>
+          <div class="process-step-inner">
+            <div><span class="process-num">02</span><h3 class="process-title">Define</h3></div>
+            <p class="process-desc">Create the strategy and project direction, so every later decision has a reason.</p>
+          </div>
+        </div>
+        <div class="process-step" data-step>
+          <div class="process-dot"></div>
+          <div class="process-step-inner">
+            <div><span class="process-num">03</span><h3 class="process-title">Design</h3></div>
+            <p class="process-desc">Build the visual and UX system that carries the strategy through every screen.</p>
+          </div>
+        </div>
+        <div class="process-step" data-step>
+          <div class="process-dot"></div>
+          <div class="process-step-inner">
+            <div><span class="process-num">04</span><h3 class="process-title">Develop</h3></div>
+            <p class="process-desc">Turn the experience into a fast, scalable, production-ready product.</p>
+          </div>
+        </div>
+        <div class="process-step" data-step>
+          <div class="process-dot"></div>
+          <div class="process-step-inner">
+            <div><span class="process-num">05</span><h3 class="process-title">Launch</h3></div>
+            <p class="process-desc">Deploy, test against real users, and fix what the plan couldn't predict.</p>
+          </div>
+        </div>
+        <div class="process-step" data-step>
+          <div class="process-dot"></div>
+          <div class="process-step-inner">
+            <div><span class="process-num">06</span><h3 class="process-title">Grow</h3></div>
+            <p class="process-desc">Keep improving the experience against real usage and business results.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- LOOM WALKTHROUGH EMBED -->
+      <div class="video-player-card reveal" id="loomVideoPlayer" data-cursor="PLAY VIDEO">
+        <div class="video-thumbnail" style="background-image: url('assets/fieldwork.jpg');"></div>
+        <div class="video-play-btn">
+          <svg viewBox="0 0 24 24" width="24" height="24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+        </div>
+        <div class="video-iframe-container">
+          <!-- Youtube Rick Roll wrapper for demo walkthrough video -->
+          <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allow="autoplay; encrypted-media; gyroscope" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY FRAMESPARK — CONCRETE POSITIONING -->
+  <section class="why" id="why">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">Studio Differentiation</div>
+        <h2 style="margin-top:16px;">Why FrameSpark?</h2>
+        <p class="hero-sub" style="margin-top:14px; max-width:640px;">Concrete engineering principles that set our studio apart from traditional agencies.</p>
+      </div>
+
+      <div class="why-principles-grid reveal">
+        <div class="principle-card">
+          <span class="principle-num">01 / PRINCIPLE</span>
+          <h3 class="principle-title">Engineering First</h3>
+          <p class="principle-desc">We don't just design screens. We architect scalable digital systems, clean component libraries, and robust API pipelines built for long-term growth.</p>
+        </div>
+
+        <div class="principle-card">
+          <span class="principle-num">02 / PRINCIPLE</span>
+          <h3 class="principle-title">AI-Native Systems</h3>
+          <p class="principle-desc">AI isn't an afterthought or decorative feature. We consider intelligent automation, LLM context routing, and machine learning from day one.</p>
+        </div>
+
+        <div class="principle-card">
+          <span class="principle-num">03 / PRINCIPLE</span>
+          <h3 class="principle-title">Design + Technology</h3>
+          <p class="principle-desc">Creative directors and core engineers collaborate in unified sprints — ensuring zero disconnect between Figma concepts and live production code.</p>
+        </div>
+
+        <div class="principle-card">
+          <span class="principle-num">04 / PRINCIPLE</span>
+          <h3 class="principle-title">Built for Scale</h3>
+          <p class="principle-desc">Database normalization, security auth, edge CDN caching, and clean code standards are established before the first production release.</p>
+        </div>
+
+        <div class="principle-card">
+          <span class="principle-num">05 / PRINCIPLE</span>
+          <h3 class="principle-title">Human Business Strategy</h3>
+          <p class="principle-desc">Technology must solve an actual business bottleneck or conversion hurdle. Every feature is tied directly to customer impact and clear ROI.</p>
+        </div>
+
+        <div class="principle-card">
+          <span class="principle-num">06 / PRINCIPLE</span>
+          <h3 class="principle-title">Continuous Experimentation</h3>
+          <p class="principle-desc">We maintain an active R&D lab, constantly testing new frameworks, AI models, and WebGL graphics to give our clients a competitive edge.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECH STACK 2.0 (CATEGORIZED DOMAINS) -->
+  <section class="tech" id="tech">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">Technical Architecture</div>
+        <h2 style="margin-top:16px;">Built with production-grade <span class="accent-word">Technology.</span></h2>
+        <p class="hero-sub" style="margin-top:14px; max-width:640px;">Proven frameworks chosen for speed, security, and developer maintainability.</p>
+      </div>
+
+      <div class="tech-domains-grid reveal">
+        <div class="tech-domain-col">
+          <span class="tech-domain-title">Frontend</span>
+          <div class="tech-domain-list">
+            <div class="tech-domain-item">React</div>
+            <div class="tech-domain-item">Next.js</div>
+            <div class="tech-domain-item">TypeScript</div>
+            <div class="tech-domain-item">HTML5 / Vanilla CSS</div>
+            <div class="tech-domain-item">WebGL / Three.js</div>
+          </div>
+        </div>
+
+        <div class="tech-domain-col">
+          <span class="tech-domain-title">Backend</span>
+          <div class="tech-domain-list">
+            <div class="tech-domain-item">Node.js</div>
+            <div class="tech-domain-item">Python</div>
+            <div class="tech-domain-item">REST & GraphQL APIs</div>
+            <div class="tech-domain-item">Express / FastAPI</div>
+            <div class="tech-domain-item">WebSockets</div>
+          </div>
+        </div>
+
+        <div class="tech-domain-col">
+          <span class="tech-domain-title">Database</span>
+          <div class="tech-domain-list">
+            <div class="tech-domain-item">PostgreSQL</div>
+            <div class="tech-domain-item">Supabase</div>
+            <div class="tech-domain-item">MongoDB</div>
+            <div class="tech-domain-item">Redis Cache</div>
+            <div class="tech-domain-item">Vector Storage</div>
+          </div>
+        </div>
+
+        <div class="tech-domain-col">
+          <span class="tech-domain-title">AI & Automation</span>
+          <div class="tech-domain-list">
+            <div class="tech-domain-item">OpenAI APIs</div>
+            <div class="tech-domain-item">LangChain / LlamaIndex</div>
+            <div class="tech-domain-item">Python ML</div>
+            <div class="tech-domain-item">Computer Vision</div>
+            <div class="tech-domain-item">Automated Webhooks</div>
+          </div>
+        </div>
+
+        <div class="tech-domain-col">
+          <span class="tech-domain-title">Cloud Infrastructure</span>
+          <div class="tech-domain-list">
+            <div class="tech-domain-item">AWS Cloud</div>
+            <div class="tech-domain-item">Vercel Edge</div>
+            <div class="tech-domain-item">Cloudflare CDN</div>
+            <div class="tech-domain-item">Docker Containers</div>
+            <div class="tech-domain-item">CI/CD Pipelines</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <div class="reveal">
+        <div class="eyebrow">About FrameSpark</div>
+        <h2 class="about-lead" style="margin-top:22px;">Good businesses deserve better digital experiences.</h2>
+      </div>
+      <div class="about-body reveal">
+        <p>FrameSpark is a digital studio focused on helping businesses turn ideas into products, brands and experiences that people remember.</p>
+        <p>We work across development, content and strategy because the best digital experiences aren't handed off between disconnected specialists — they're built by one team thinking about the whole picture at once.</p>
+        <p>Our approach: understand the problem deeply, decide what actually matters, then build it with craft.</p>
+        <div class="values">
+          <span class="value-chip">Clarity</span>
+          <span class="value-chip">Craft</span>
+          <span class="value-chip">Curiosity</span>
+          <span class="value-chip">Ownership</span>
+          <span class="value-chip">Impact</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GLOBAL REACH 3D GLOBE -->
+  <section class="global-reach" id="map">
+    <div class="container">
+      <div class="section-header reveal" style="text-align:center;">
+        <div class="eyebrow">Global Reach</div>
+        <h2 style="margin-top:16px;">Building for ambitious brands <span class="accent-word">worldwide.</span></h2>
+        <p class="hero-sub" style="margin-top:14px; max-width:620px; margin-left:auto; margin-right:auto;">From Silicon Valley SaaS platforms to European fintech brands and Asian design studios. Drag to rotate our interactive 3D hub network.</p>
+      </div>
+
+      <div class="globe-wrapper reveal">
+        <canvas id="globeCanvas"></canvas>
+        <div class="globe-overlay-card" id="globeCard">
+          <div class="globe-pin-city" id="globeCity">📍 San Francisco, CA</div>
+          <div class="globe-pin-type" id="globeType">Silicon Valley Client Hub · SaaS Platform</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEMBERS -->
+  <section class="members" id="members">
+    <div class="container">
+      <div class="members-grid-header reveal">
+        <div>
+          <div class="eyebrow">Members</div>
+          <h2 class="subpage-title" style="margin-top:22px;">Meet the people behind the spark.</h2>
+          <p class="hero-sub" style="margin-top:18px; max-width:540px;">Add every team member here with their role, photo, and a mini portfolio—so clients can see who's doing the work and what they've shipped.</p>
+          <div class="hero-ctas" style="margin-top:32px;">
+            <div class="magnetic-wrap">
+              <a href="#contact" class="btn-primary" data-cursor="JOIN">Work with us</a>
+            </div>
+            <div class="magnetic-wrap">
+              <a href="#work" class="btn-secondary">Agency portfolio</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="tip-box reveal spotlight-card">
+          <h4>Tip</h4>
+          <p>Replace the placeholder images with your real photos (keep them square for the best look). You can also link each member to Instagram, LinkedIn, Behance, GitHub, or a personal site.</p>
+          <ul>
+            <li>Photos: place files like <code>./assets/team/name.jpg</code></li>
+            <li>Portfolios: use 3–6 highlights per person</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- TEAM LIST -->
+      <div class="reveal" style="margin-top: 80px;">
+        <div style="display:flex; justify-content:space-between; align-items:flex-end; border-bottom:1px solid var(--line); padding-bottom:16px; margin-bottom:32px;">
+          <div>
+            <h3 style="font-size: 1.8rem; font-family:'Space Grotesk',sans-serif;">Team</h3>
+            <p style="color:var(--text-2); font-size:14px; margin-top:4px;">Placeholders below—swap in your real names/roles/links.</p>
+          </div>
+          <a href="#contact" class="mono" style="font-size:12px; color:var(--accent); font-weight:500;" data-cursor="HIRE">Hire FrameSpark →</a>
+        </div>
+
+        <div class="team-grid">
+          <!-- Member 1: Raghunath N -->
+          <div class="member-card spotlight-card">
+            <div>
+              <div class="member-header">
+                <div class="member-avatar">RN</div>
+                <div class="member-info">
+                  <h4 class="member-name">Raghunath N</h4>
+                  <span class="member-role">Founder & CEO</span>
+                </div>
+              </div>
+              <p class="member-desc">Founder and CEO. Raghunath drives FrameSpark's visual direction, brand identity and creative strategy across campaigns, content and web.</p>
+              
+              <div class="member-links">
+                <a href="#" class="member-btn" data-cursor="LINK">LinkedIn</a>
+                <a href="#work" class="member-btn" data-cursor="VIEW">Portfolio</a>
+              </div>
+            </div>
+            <div>
+              <span class="member-highlights-lbl">Portfolio Highlights</span>
+              <ul class="member-list">
+                <li>Brand identity systems & visual guidelines</li>
+                <li>Launch reels & short-form campaigns</li>
+                <li>Product & food photography direction</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Member 2: Lokesh Kanagaraj -->
+          <div class="member-card spotlight-card">
+            <div>
+              <div class="member-header">
+                <div class="member-avatar">LK</div>
+                <div class="member-info">
+                  <h4 class="member-name">Lokesh Kanagaraj</h4>
+                  <span class="member-role">Media Director</span>
+                </div>
+              </div>
+              <p class="member-desc">Media director overseeing video production, post-production and creative shoots—ensuring high-quality content that performs on social platforms.</p>
+              
+              <div class="member-links">
+                <a href="#" class="member-btn" data-cursor="LINK">LinkedIn</a>
+                <a href="#process" class="member-btn" data-cursor="PLAY">Showreel</a>
+              </div>
+            </div>
+            <div>
+              <span class="member-highlights-lbl">Portfolio Highlights</span>
+              <ul class="member-list">
+                <li>Short-form social video & reels production</li>
+                <li>Long-form brand films & client showreels</li>
+                <li>Motion graphics & editing workflows</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Member 3: Niranjana A -->
+          <div class="member-card spotlight-card">
+            <div>
+              <div class="member-header">
+                <div class="member-avatar">NA</div>
+                <div class="member-info">
+                  <h4 class="member-name">Niranjana A</h4>
+                  <span class="member-role">Manager & Creative Director</span>
+                </div>
+              </div>
+              <p class="member-desc">Creative director overseeing Website Designing, visual and conceptual direction of projects.</p>
+              
+              <div class="member-links">
+                <a href="#" class="member-btn" data-cursor="LINK">LinkedIn</a>
+                <a href="#process" class="member-btn" data-cursor="PLAY">Showreel</a>
+              </div>
+            </div>
+            <div>
+              <span class="member-highlights-lbl">Portfolio Highlights</span>
+              <ul class="member-list">
+                <li>Develops creative vision for projects</li>
+                <li>Ensures the brand identity and message</li>
+                <li>Brainstorms innovative ideas and concepts</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Member 4: Devasena JG -->
+          <div class="member-card spotlight-card">
+            <div>
+              <div class="member-header">
+                <div class="member-avatar">DG</div>
+                <div class="member-info">
+                  <h4 class="member-name">Devasena JG</h4>
+                  <span class="member-role">Director & HR</span>
+                </div>
+              </div>
+              <p class="member-desc">People operations lead managing hiring, onboarding and team culture—building the systems that help our creatives do their best work.</p>
+              
+              <div class="member-links">
+                <a href="#contact" class="member-btn" data-cursor="MAIL">Contact</a>
+              </div>
+            </div>
+            <div>
+              <span class="member-highlights-lbl">Focus Areas</span>
+              <ul class="member-list">
+                <li>Recruitment & onboarding</li>
+                <li>People ops & payroll</li>
+                <li>Learning & team development</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOCIAL PROOF (TESTIMONIALS SLIDER) -->
+  <section class="proof" id="proof">
+    <div class="container">
+      <div class="section-head reveal" style="padding-top: 0;">
+        <h2>Trusted by innovators.</h2>
+        <p>Real-world feedback from founders and teams we partner with.</p>
+      </div>
+
+      <div class="testimonial-slider-wrap reveal">
+        <div class="testimonial-track" id="testimonialTrack">
+          <!-- Slide 1 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <p class="testimonial-quote">"FrameSpark created an absolute masterpiece for Megathon // Yuva’26. The cybernetic aesthetic, interactive HUD, and seamless challenge explorer completely blew our participants and sponsors away."</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar" style="background-image: url('https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80');"></div>
+                <div class="testimonial-meta">
+                  <h4>Yuva’26 Organizing Committee</h4>
+                  <p>SRM Institute of Science & Technology</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 2 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <p class="testimonial-quote">"They are fast, communicative, and extremely detailed. Rebuilding our visual identity alongside a highly optimized SEO content system has transformed our incoming sales pipeline."</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar" style="background-image: url('https://randomuser.me/api/portraits/men/46.jpg');"></div>
+                <div class="testimonial-meta">
+                  <h4>Marcus Chen</h4>
+                  <p>Product Lead, Northline Systems</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 3 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <p class="testimonial-quote">"Unlike other studios who just build what they are told, FrameSpark challenged our initial assumptions and helped design a digital service structure that saves us hours every week."</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar" style="background-image: url('https://randomuser.me/api/portraits/women/68.jpg');"></div>
+                <div class="testimonial-meta">
+                  <h4>Elena Rostova</h4>
+                  <p>Operations Lead, Fieldwork Co.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-controls">
+          <div class="testimonial-dot active" data-index="0"></div>
+          <div class="testimonial-dot" data-index="1"></div>
+          <div class="testimonial-dot" data-index="2"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIVE BUDGET CALCULATOR -->
+  <section class="calc-section" id="calculator">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>Live Cost Estimator</h2>
+        <p>Determine your ballpark budget range based on scope before messaging us.</p>
+      </div>
+
+      <div class="calculator-card reveal" id="budgetCalculator">
+        <!-- Step 1: Type -->
+        <div class="calc-step">
+          <span class="calc-label">01. What are we building?</span>
+          <div class="calc-options">
+            <button type="button" class="calc-btn active" data-calc-type="website">Marketing Site</button>
+            <button type="button" class="calc-btn" data-calc-type="webapp">Web Application</button>
+            <button type="button" class="calc-btn" data-calc-type="ecommerce">E-commerce</button>
+            <button type="button" class="calc-btn" data-calc-type="branding">Branding & Design</button>
+          </div>
+        </div>
+
+        <!-- Step 2: Slider pages -->
+        <div class="calc-step">
+          <span class="calc-label" id="calcSliderLabel">02. Number of Pages</span>
+          <div class="calc-slider-wrap">
+            <input type="range" id="calcPages" class="calc-slider" min="1" max="15" value="5">
+            <span class="calc-slider-val" id="calcPagesVal">5</span>
+          </div>
+        </div>
+
+        <!-- Step 3: Features checkboxes -->
+        <div class="calc-step">
+          <span class="calc-label">03. Project Add-ons & Features</span>
+          <div class="calc-features-grid">
+            <div class="calc-feature-checkbox" data-feature="cms">
+              <span class="calc-checkbox-box"></span>
+              <span>Content Management (CMS)</span>
+            </div>
+            <div class="calc-feature-checkbox" data-feature="auth">
+              <span class="calc-checkbox-box"></span>
+              <span>User Login / Accounts</span>
+            </div>
+            <div class="calc-feature-checkbox" data-feature="animations">
+              <span class="calc-checkbox-box"></span>
+              <span>Premium Animations</span>
+            </div>
+            <div class="calc-feature-checkbox" data-feature="integrations">
+              <span class="calc-checkbox-box"></span>
+              <span>API Integrations</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Calculated range and apply button -->
+        <div class="calc-result">
+          <div>
+            <span class="calc-label" style="margin-bottom: 5px;">Rough Budget Range</span>
+            <div class="calc-price">
+              <span class="calc-price-accent" id="calcPriceMin">₹69,000</span> — <span class="calc-price-accent" id="calcPriceMax">₹86,250</span>
+            </div>
+          </div>
+          <div style="display:flex; gap:10px; flex-wrap:wrap; justify-content:center; margin-top:16px;">
+            <button type="button" class="calc-apply-btn" id="calcPrefillBtn" data-cursor="PREFILL">
+              Pre-fill Contact Form
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M19 9l-7 7-7-7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button type="button" class="calc-btn" id="generateProposalBtn" style="padding:12px 18px;" data-cursor="PDF">
+              📄 Download Proposal PDF
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE ROI & REVENUE LIFT CALCULATOR -->
+  <section class="roi-section" id="roi">
+    <div class="container">
+      <div class="section-head reveal" style="text-align:center;">
+        <div class="eyebrow">Financial Impact</div>
+        <h2 style="margin-top:16px;">Calculate your projected <span class="accent-word">Revenue Lift.</span></h2>
+        <p class="hero-sub" style="margin-top:14px; max-width:620px; margin-left:auto; margin-right:auto;">Move the sliders below to estimate your return on investment after a FrameSpark UX & performance redesign.</p>
+      </div>
+
+      <div class="roi-card reveal">
+        <div>
+          <div class="roi-group">
+            <div class="roi-label-row">
+              <span class="roi-label">Monthly Website Traffic</span>
+              <span class="roi-val" id="roiTrafficVal">25,000 visitors</span>
+            </div>
+            <input type="range" class="roi-slider" id="roiTraffic" min="2000" max="200000" step="1000" value="25000">
+          </div>
+
+          <div class="roi-group">
+            <div class="roi-label-row">
+              <span class="roi-label">Average Order / Deal Value (AOV)</span>
+              <span class="roi-val" id="roiDealVal">₹5,000</span>
+            </div>
+            <input type="range" class="roi-slider" id="roiDeal" min="500" max="50000" step="500" value="5000">
+          </div>
+
+          <div class="roi-group">
+            <div class="roi-label-row">
+              <span class="roi-label">Current Conversion Rate</span>
+              <span class="roi-val" id="roiConvVal">1.2%</span>
+            </div>
+            <input type="range" class="roi-slider" id="roiConv" min="0.3" max="4.0" step="0.1" value="1.2">
+          </div>
+        </div>
+
+        <div class="roi-output-box">
+          <span class="mono" style="font-size:11px; color:var(--text-3); text-transform:uppercase;">Projected Net Revenue Lift / Month</span>
+          <div class="roi-gain-num" id="roiGainVal">+₹1,80,000 / mo</div>
+          <p style="font-size:13px; color:var(--text-2); margin-top:8px;" id="roiSubText">Based on FrameSpark's average 2.2x conversion architecture lift (1.2% ➔ 2.64% Conv).</p>
+          <a href="#contact" class="btn-primary" style="margin-top:20px; width:100%; justify-content:center;">Capture This Growth →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIT QUIZ -->
+  <section class="quiz-section" id="quiz">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>Not sure where to start?</h2>
+        <p>Answer 3 quick questions to discover the best fit service and start your project.</p>
+      </div>
+
+      <div class="quiz-card reveal" id="quizCard">
+        <div class="quiz-progress"><div class="quiz-progress-fill" id="quizProgressFill"></div></div>
+        
+        <div class="quiz-slides">
+          <!-- Slide 0 -->
+          <div class="quiz-slide active">
+            <h3 class="quiz-question">What is your primary goal?</h3>
+            <div class="quiz-options">
+              <button class="quiz-option-btn" data-quiz-val="website">Rebuild marketing site & get leads</button>
+              <button class="quiz-option-btn" data-quiz-val="webapp">Launch a new custom web product / SaaS</button>
+              <button class="quiz-option-btn" data-quiz-val="branding">Refresh our branding and logo systems</button>
+              <button class="quiz-option-btn" data-quiz-val="strategy">Structure growth pathways & SEO strategy</button>
+            </div>
+          </div>
+
+          <!-- Slide 1 -->
+          <div class="quiz-slide">
+            <h3 class="quiz-question">What is your budget ceiling?</h3>
+            <div class="quiz-options">
+              <button class="quiz-option-btn" data-quiz-val="low">Under ₹50,000</button>
+              <button class="quiz-option-btn" data-quiz-val="mid">₹50,000 — ₹1.5 Lakhs</button>
+              <button class="quiz-option-btn" data-quiz-val="high">Over ₹1.5 Lakhs</button>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="quiz-slide">
+            <h3 class="quiz-question">What is your project timeline?</h3>
+            <div class="quiz-options">
+              <button class="quiz-option-btn" data-quiz-val="asap">ASAP (Immediate kickoff)</button>
+              <button class="quiz-option-btn" data-quiz-val="soon">1-2 months</button>
+              <button class="quiz-option-btn" data-quiz-val="flexible">Flexible (No rush)</button>
+            </div>
+          </div>
+
+          <!-- Slide 3 (Results) -->
+          <div class="quiz-slide">
+            <div class="quiz-result-box">
+              <span class="calc-label">Our Service Suggestion</span>
+              <h3 class="quiz-result-title" id="quizResTitle">Build (Web Development)</h3>
+              <p class="quiz-result-desc" id="quizResDesc">We suggest establishing a solid custom website builder structure to drive brand validation and customer contact conversion.</p>
+              
+              <div style="display: flex; gap: 14px; justify-content: center; flex-wrap: wrap;">
+                <button class="calc-apply-btn" id="quizApplyBtn" data-cursor="APPLY">Apply and Fill Form</button>
+                <button class="calc-btn" id="quizRestartBtn" style="padding: 14px 20px;">Restart Quiz</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="quiz-nav">
+          <button class="quiz-back" id="quizBack" style="visibility: hidden;">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+            Back
+          </button>
+          <button class="calc-apply-btn" id="quizNext" style="display: none;" disabled>Next Step</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHTS / BLOG -->
+  <section class="insights" id="insights">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>Ideas worth exploring.</h2>
+        <p>Read our recent logs covering technology, design, and studio insights.</p>
+      </div>
+      <div class="insight-grid reveal">
+        <a href="blog/trustworthy.html" class="insight-card">
+          <span class="insight-cat">Web Design</span>
+          <h3 class="insight-title">What makes a website feel trustworthy in the first 5 seconds</h3>
+          <div class="insight-meta">5 min read · Published</div>
+        </a>
+        <a href="blog/strategy.html" class="insight-card">
+          <span class="insight-cat">Strategy</span>
+          <h3 class="insight-title">Why strategy should come before your next redesign</h3>
+          <div class="insight-meta">6 min read · Published</div>
+        </a>
+        <a href="blog/tech-stack.html" class="insight-card">
+          <span class="insight-cat">Technology</span>
+          <h3 class="insight-title">Choosing the right stack for a business, not a resume</h3>
+          <div class="insight-meta">8 min read · Published</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="section-head reveal" style="padding-bottom:20px;"><h2>Frequently asked.</h2></div>
+
+      <div class="faq-item open">
+        <button class="faq-q"><span>What does FrameSpark do?</span><span class="plus"></span></button>
+        <div class="faq-a"><p>We combine web development, content creation and business strategy to help businesses build, launch and grow digital products and brands.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>How does a project usually work?</span><span class="plus"></span></button>
+        <div class="faq-a"><p>We start with discovery to understand your business and goals, define a strategy and scope, then move through design, development, launch and ongoing growth.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>How much does a website cost?</span><span class="plus"></span></button>
+        <div class="faq-a"><p>It depends on scope — a landing page and a full web application are very different projects. Tell us what you're building and we'll give you a clear estimate.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>How long does a project take?</span><span class="plus"></span></button>
+        <div class="faq-a"><p>Timelines vary by scope and complexity. We'll give you a realistic timeline after discovery — we don't promise dates we can't keep.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>Do you work with startups?</span><span class="plus"></span></button>
+        <div class="faq-a"><p>Yes. We work with early-stage founders as well as established businesses looking to rebuild or grow their digital presence.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>Can you redesign an existing website?</span><span class="plus"></span></button>
+        <div class="faq-a"><p>Yes. We can audit what you have, keep what's working, and rebuild the rest with a clearer strategy behind it.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>Do you provide ongoing support?</span><span class="plus"></span></button>
+        <div class="faq-a"><p>Yes, we offer ongoing support and iteration after launch — most digital products keep improving well past launch day.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>Do you work internationally?</span><span class="plus"></span></button>
+        <div class="faq-a"><p>We're based in India and work with clients remotely. Reach out and we'll confirm fit for your timezone and project.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENT PORTAL DEMO MODE -->
+  <section class="portal-demo" id="portal">
+    <div class="container">
+      <div class="section-header reveal" style="text-align:center;">
+        <div class="eyebrow">Client Experience</div>
+        <h2 style="margin-top:16px;">Real-time transparency with our <span class="accent-word">Client Portal.</span></h2>
+        <p class="hero-sub" style="margin-top:14px; max-width:620px; margin-left:auto; margin-right:auto;">No endless email chains. Track active sprints, review Figma components, inspect live staging links, and verify milestones in one central hub.</p>
+      </div>
+
+      <div class="portal-card spotlight-card reveal">
+        <div class="portal-header">
+          <div class="portal-dots"><span></span><span></span><span></span></div>
+          <div class="portal-tabs">
+            <button class="portal-tab active" data-portal-tab="sprint">⚡ Active Sprint</button>
+            <button class="portal-tab" data-portal-tab="figma">🎨 Figma Boards</button>
+            <button class="portal-tab" data-portal-tab="staging">🚀 Live Staging</button>
+            <button class="portal-tab" data-portal-tab="milestones">📊 Milestones</button>
+          </div>
+          <div class="portal-status"><span class="pulse-dot"></span> Live Demo Mode</div>
+        </div>
+
+        <div class="portal-body">
+          <!-- Sprint Kanban View -->
+          <div class="portal-view active" id="portalViewSprint">
+            <div class="kanban-grid">
+              <div class="kanban-col" data-col="design">
+                <div class="kanban-title"><span>🎨 In Design</span><span class="kanban-count">2</span></div>
+                <div class="kanban-card" draggable="true" id="kc1">
+                  <strong>Homepage Hero 3D Interactive Mesh</strong>
+                  <div><span class="kanban-card-tag">Figma v2.4</span></div>
+                </div>
+                <div class="kanban-card" draggable="true" id="kc2">
+                  <strong>Custom Design System Tokens</strong>
+                  <div><span class="kanban-card-tag">Brand Kit</span></div>
+                </div>
+              </div>
+              <div class="kanban-col" data-col="dev">
+                <div class="kanban-title"><span>⚙️ In Development</span><span class="kanban-count">2</span></div>
+                <div class="kanban-card" draggable="true" id="kc3">
+                  <strong>Web Audio SFX Synthesizer</strong>
+                  <div><span class="kanban-card-tag">JS Module</span></div>
+                </div>
+                <div class="kanban-card" draggable="true" id="kc4">
+                  <strong>Live Budget Estimator Equations</strong>
+                  <div><span class="kanban-card-tag">API Form</span></div>
+                </div>
+              </div>
+              <div class="kanban-col" data-col="qa">
+                <div class="kanban-title"><span>🧪 QA & Staging</span><span class="kanban-count">1</span></div>
+                <div class="kanban-card" draggable="true" id="kc5">
+                  <strong>Mobile Viewport Responsive Check</strong>
+                  <div><span class="kanban-card-tag">Testing</span></div>
+                </div>
+              </div>
+              <div class="kanban-col" data-col="shipped">
+                <div class="kanban-title"><span>✅ Shipped</span><span class="kanban-count">1</span></div>
+                <div class="kanban-card" draggable="true" id="kc6">
+                  <strong>Case Studies (Megathon, Northline, Fieldwork)</strong>
+                  <div><span class="kanban-card-tag">Production</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Figma View -->
+          <div class="portal-view" id="portalViewFigma">
+            <div class="staging-box">
+              <div style="font-size:36px; margin-bottom:12px;">🎨</div>
+              <h3>Live Figma Prototype Sync</h3>
+              <p style="color:var(--text-2); font-size:13px; margin:8px 0 16px 0;">All typography rules, color tokens, and layout components are synced live to your workspace.</p>
+              <div class="staging-url">figma.com/@framespark-studio/megathon-v2</div>
+            </div>
+          </div>
+
+          <!-- Staging View -->
+          <div class="portal-view" id="portalViewStaging">
+            <div class="staging-box">
+              <div style="font-size:36px; margin-bottom:12px;">🚀</div>
+              <h3>Isolated Staging Build</h3>
+              <p style="color:var(--text-2); font-size:13px; margin:8px 0 16px 0;">Test every new sprint on a secure password-protected URL before pushing to production.</p>
+              <div class="staging-url">https://megathon-flame.vercel.app/</div>
+            </div>
+          </div>
+
+          <!-- Milestones View -->
+          <div class="portal-view" id="portalViewMilestones">
+            <div class="milestone-bar-wrap">
+              <div style="display:flex; justify-content:space-between; align-items:center;">
+                <strong style="font-size:15px;">Project Completion</strong>
+                <span style="font-family:'JetBrains Mono',monospace; color:var(--accent); font-weight:700;">78% Completed</span>
+              </div>
+              <div class="milestone-track">
+                <div class="milestone-fill"></div>
+              </div>
+              <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(140px, 1fr)); gap:12px; margin-top:16px; font-size:12px; color:var(--text-2);">
+                <div>✅ Sprint 1: Discovery</div>
+                <div>✅ Sprint 2: Architecture</div>
+                <div>⚡ Sprint 3: Full Dev (Current)</div>
+                <div>⏳ Sprint 4: Launch</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final-cta" id="finalCta">
+    <div class="cta-spark" id="ctaSpark"></div>
+    <div class="container">
+      <h2 class="reveal">Have an idea worth building?</h2>
+      <p class="reveal">Tell us what you're working on. We'll figure out the next step together.</p>
+      <div class="hero-ctas reveal">
+        <div class="magnetic-wrap">
+          <a href="#contact" class="btn-primary">Start a Project
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 19L19 5M19 5H8M19 5V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+        <div class="magnetic-wrap">
+          <a href="#contact" class="btn-secondary">Talk to FrameSpark</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info reveal">
+        <div class="eyebrow">Contact</div>
+        <h2 style="margin-top:22px;">Let's start with your idea.</h2>
+        <p>Choose whether to send an instant project request or book a direct discovery call with our team.</p>
+        <div class="contact-methods">
+          <a href="mailto:raghunath.n2005@gmail.com">raghunath.n2005@gmail.com <span class="arrow">→</span></a>
+          <a href="https://wa.me/918015432653" target="_blank" rel="noopener">WhatsApp: +91 8015432653 <span class="arrow">→</span></a>
+          <a href="tel:+918015432653">Call: +91 8015432653 <span class="arrow">→</span></a>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <!-- Calendly Style Tab Selector -->
+        <div class="contact-tabs">
+          <button class="contact-tab-btn active" id="contactTabForm">Send a Message</button>
+          <button class="contact-tab-btn" id="contactTabCall">Book a Call</button>
+        </div>
+
+        <!-- Lead Form -->
+        <div class="contact-form-container" id="contactFormContainer">
+          <form id="contactForm" novalidate>
+            <!-- Spam Protection Honeypot field (hidden from real users) -->
+            <div class="hp-field">
+              <label for="fHoneypot">Fill this if you are a bot</label>
+              <input type="text" id="fHoneypot" name="fHoneypot" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="form-row">
+              <div class="field"><label for="fName">Name</label><input id="fName" name="name" type="text" required></div>
+              <div class="field"><label for="fEmail">Email</label><input id="fEmail" name="email" type="email" required></div>
+            </div>
+            <div class="form-row">
+              <div class="field"><label for="fCompany">Company</label><input id="fCompany" name="company" type="text"></div>
+              <div class="field">
+                <label for="fType">Project type</label>
+                <select id="fType" name="type" required>
+                  <option value="">Select one</option>
+                  <option value="Website">Website</option>
+                  <option value="Web Application">Web Application</option>
+                  <option value="Branding">Branding</option>
+                  <option value="Content">Content</option>
+                  <option value="Strategy">Strategy</option>
+                  <option value="E-commerce">E-commerce</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field" style="margin-bottom:20px;">
+              <label>Budget range</label>
+              <div class="pill-group" id="budgetGroup">
+                <button type="button" class="pill" data-val="Under ₹25K">Under ₹25K</button>
+                <button type="button" class="pill" data-val="₹25K–₹50K">₹25K–₹50K</button>
+                <button type="button" class="pill" data-val="₹50K–₹1L">₹50K–₹1L</button>
+                <button type="button" class="pill" data-val="₹1L–₹3L">₹1L–₹3L</button>
+                <button type="button" class="pill" data-val="₹3L+">₹3L+</button>
+                <button type="button" class="pill" data-val="Not sure yet">Not sure yet</button>
+              </div>
+            </div>
+
+            <div class="field" style="margin-bottom:20px;">
+              <label>Timeline</label>
+              <div class="pill-group" id="timelineGroup">
+                <button type="button" class="pill" data-val="ASAP">ASAP</button>
+                <button type="button" class="pill" data-val="1–2 months">1–2 months</button>
+                <button type="button" class="pill" data-val="2–4 months">2–4 months</button>
+                <button type="button" class="pill" data-val="4+ months">4+ months</button>
+                <button type="button" class="pill" data-val="Flexible">Flexible</button>
+              </div>
+            </div>
+
+            <div class="field" style="margin-bottom:8px;">
+              <label for="fMsg">Tell us about your project</label>
+              <textarea id="fMsg" name="message" required></textarea>
+            </div>
+
+            <button type="submit" class="form-submit" id="submitBtn">Let's Build Something
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 19L19 5M19 5H8M19 5V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </form>
+
+          <div class="form-success" id="formSuccess">
+            <div class="check">✓</div>
+            <h3>Message received.</h3>
+            <p>Thanks for reaching out — we'll get back to you within a couple of business days.</p>
+          </div>
+        </div>
+
+        <!-- Calendly Embed Widget Container -->
+        <div class="contact-calendly-container" id="contactCalendlyContainer">
+          <!-- Placeholder Calendly inline embed frame -->
+          <iframe src="https://calendly.com/framespark-studio/intro?embed_domain=framespark.studio&embed_type=Inline" width="100%" height="100%" frameborder="0"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FLOATING WIDGETS -->
+<div class="floating-widgets">
+  <!-- WhatsApp floating widget -->
+  <a href="https://wa.me/918015432653?text=Hi%20FrameSpark!%20I'd%20like%20to%20discuss%20a%20project." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" data-cursor="CHAT">
+    <div class="whatsapp-badge"></div>
+    <svg viewBox="0 0 448 512"><path fill="currentColor" d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+  </a>
+</div>
+
+<!-- EXIT INTENT OR SCROLL-DEPTH CTA POPUP -->
+<div class="exit-cta" id="exitCta">
+  <span class="exit-cta-close" id="exitClose">&times;</span>
+  <h4>Let's validate your project idea</h4>
+  <p>Not sure where to begin? Take our quick 3-step studio quiz to find the right scope and strategy for your brand.</p>
+  <a href="#quiz" class="btn-primary" id="exitQuizBtn">Take the 2-Min Quiz</a>
+</div>
+
+<!-- ANIMATED BOT ROBOT ("SPARKY 🤖") -->
+<div id="robotBot">
+  <div class="bot-tooltip" id="botTooltip">Hi! Ask Sparky 🤖</div>
+  
+  <div class="bot-launcher" id="botLauncher" aria-label="Talk to Sparky Robot Assistant" data-cursor="BOT">
+    <div class="bot-badge"></div>
+    <svg class="robot-svg" viewBox="0 0 100 100" fill="none">
+      <line x1="50" y1="22" x2="50" y2="8" stroke="#415A77" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="50" cy="7" r="5" class="robot-antenna-glow" fill="#778DA9"/>
+      <g class="robot-head">
+        <rect x="20" y="22" width="60" height="42" rx="12" fill="#1B263B" stroke="#415A77" stroke-width="3"/>
+        <rect x="26" y="28" width="48" height="30" rx="8" fill="#0D1B2A"/>
+        <circle cx="38" cy="43" r="5" fill="#778DA9" class="robot-eye"/>
+        <circle cx="62" cy="43" r="5" fill="#778DA9" class="robot-eye"/>
+        <path d="M42 51 Q50 56 58 51" stroke="#778DA9" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+      </g>
+      <path d="M30 64 L70 64 L76 80 L24 80 Z" fill="#1B263B" stroke="#415A77" stroke-width="2"/>
+    </svg>
+
+  </div>
+
+  <div class="bot-window" id="botWindow">
+    <div class="bot-win-header">
+      <div class="bot-win-title">
+        <div class="bot-status-dot"></div>
+        <span>Sparky 🤖 — AI Assistant</span>
+      </div>
+      <button class="bot-win-close" id="botWinClose" aria-label="Close Chat">&times;</button>
+    </div>
+    <div class="bot-win-body" id="botWinBody">
+      <div class="bot-msg bot">
+        ⚡ Beep boop! Hi there! I'm <strong>Sparky</strong>, FrameSpark's AI Assistant. How can I help you spark your next digital project today?
+      </div>
+      <div class="bot-chips" id="botChips">
+        <button class="bot-chip" data-ask="calculator">💰 Live Budget Estimate</button>
+        <button class="bot-chip" data-ask="quiz">🎯 2-Min Match Quiz</button>
+        <button class="bot-chip" data-ask="book">📅 Book an Intro Call</button>
+        <button class="bot-chip" data-ask="members">👥 Meet Team Members</button>
+        <button class="bot-chip" data-ask="work">🚀 View Portfolio</button>
+      </div>
+    </div>
+    <div class="bot-win-footer">
+      <input type="text" class="bot-win-input" id="botInput" placeholder="Ask Sparky anything..." />
+      <button class="bot-win-send" id="botSend" aria-label="Send message">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M22 2L11 13M22 2L15 22L11 13M22 2L2 9L11 13M22 2L2 9L11 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- COMMAND PALETTE (CMD+K) OVERLAY -->
+<div class="cmd-overlay" id="cmdPalette">
+  <div class="cmd-box">
+    <div class="cmd-header">
+      <span class="cmd-icon">⚡</span>
+      <input type="text" class="cmd-input" id="cmdInput" placeholder="Type a command or search section..." />
+      <span class="cmd-esc">ESC</span>
+    </div>
+    <div class="cmd-list" id="cmdList">
+      <a href="#engine" class="cmd-item" data-cmd="engine">
+        <div class="cmd-item-left"><span class="cmd-item-icon">⚙️</span><span>FrameSpark Engine Pipeline</span></div>
+        <span class="cmd-item-shortcut">Jump to #engine</span>
+      </a>
+      <a href="#services" class="cmd-item" data-cmd="services">
+        <div class="cmd-item-left"><span class="cmd-item-icon">🛠️</span><span>Explore Studio Services</span></div>
+        <span class="cmd-item-shortcut">Jump to #services</span>
+      </a>
+      <a href="#build-ecosystem" class="cmd-item" data-cmd="build-ecosystem">
+        <div class="cmd-item-left"><span class="cmd-item-icon">⚡</span><span>What We Build Ecosystem</span></div>
+        <span class="cmd-item-shortcut">Jump to #build-ecosystem</span>
+      </a>
+      <a href="#work" class="cmd-item" data-cmd="work">
+        <div class="cmd-item-left"><span class="cmd-item-icon">🚀</span><span>View Featured Work</span></div>
+        <span class="cmd-item-shortcut">Jump to #work</span>
+      </a>
+      <a href="#architecture" class="cmd-item" data-cmd="architecture">
+        <div class="cmd-item-left"><span class="cmd-item-icon">🏗️</span><span>System Architecture (How It Works)</span></div>
+        <span class="cmd-item-shortcut">Jump to #architecture</span>
+      </a>
+      <a href="#lab" class="cmd-item" data-cmd="lab">
+        <div class="cmd-item-left"><span class="cmd-item-icon">🧪</span><span>FrameSpark R&D Lab</span></div>
+        <span class="cmd-item-shortcut">Jump to #lab</span>
+      </a>
+      <a href="#calculator" class="cmd-item" data-cmd="calculator">
+        <div class="cmd-item-left"><span class="cmd-item-icon">💰</span><span>Interactive Budget Calculator</span></div>
+        <span class="cmd-item-shortcut">Jump to #calculator</span>
+      </a>
+      <a href="#members" class="cmd-item" data-cmd="members">
+        <div class="cmd-item-left"><span class="cmd-item-icon">👥</span><span>Meet Team Members</span></div>
+        <span class="cmd-item-shortcut">Jump to #members</span>
+      </a>
+      <a href="#quiz" class="cmd-item" data-cmd="quiz">
+        <div class="cmd-item-left"><span class="cmd-item-icon">🎯</span><span>Take Studio Strategy Quiz</span></div>
+        <span class="cmd-item-shortcut">Jump to #quiz</span>
+      </a>
+      <a href="#contact" class="cmd-item" data-cmd="contact">
+        <div class="cmd-item-left"><span class="cmd-item-icon">📅</span><span>Book a Call & Contact</span></div>
+        <span class="cmd-item-shortcut">Jump to #contact</span>
+      </a>
+      <div class="cmd-item" id="cmdToggleTheme">
+        <div class="cmd-item-left"><span class="cmd-item-icon">🌓</span><span>Toggle Light / Dark Theme</span></div>
+        <span class="cmd-item-shortcut">Action</span>
+      </div>
+      <div class="cmd-item" id="cmdOpenBot">
+        <div class="cmd-item-left"><span class="cmd-item-icon">🤖</span><span>Chat with Sparky Robot Assistant</span></div>
+        <span class="cmd-item-shortcut">Action</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- PROPOSAL OVERLAY MODAL -->
+<div class="proposal-overlay" id="proposalModal">
+  <div class="proposal-box">
+    <div class="proposal-brand">
+      <div class="proposal-logo"><span class="proposal-logo-dot"></span>FrameSpark Studio</div>
+      <div class="proposal-date" id="propDate">Date: August 2026</div>
+    </div>
+    
+    <h2 class="proposal-title">Custom Scope & Strategy Proposal</h2>
+    <p class="proposal-subtitle">Prepared for prospective client · Project estimate generated via FrameSpark Estimator.</p>
+    
+    <div class="proposal-grid">
+      <div>
+        <div class="proposal-cell-label">Estimated Budget</div>
+        <div class="proposal-cell-value accent" id="propBudget">₹69,000 — ₹86,250</div>
+      </div>
+      <div>
+        <div class="proposal-cell-label">Estimated Sprint Timeline</div>
+        <div class="proposal-cell-value" id="propTimeline">2 - 3 Weeks</div>
+      </div>
+      <div>
+        <div class="proposal-cell-label">Primary Deliverable</div>
+        <div class="proposal-cell-value" id="propDeliverable">Web Development & UX</div>
+      </div>
+      <div>
+        <div class="proposal-cell-label">Team Allocation</div>
+        <div class="proposal-cell-value">4 Core Specialists</div>
+      </div>
+    </div>
+    
+    <div class="proposal-section-title">Included Scope Deliverables</div>
+    <ul class="proposal-list">
+      <li>Custom responsive web architecture & high-conversion UI/UX</li>
+      <li>Speed optimization & dynamic WebGL / CSS animations</li>
+      <li>SEO structure, OpenGraph meta integration & sitemap indexing</li>
+      <li>Web3Forms API lead integration with spam honeypot filters</li>
+      <li>12-Month warranty & post-launch support</li>
+    </ul>
+    
+    <div class="proposal-actions">
+      <button class="btn-close-prop" id="propCloseBtn">Close</button>
+      <button class="btn-print" id="propPrintBtn">🖨️ Export PDF / Print</button>
+    </div>
+  </div>
+</div>
+
+<!-- MEMBER DETAIL BIG PANEL MODAL -->
+<div class="member-panel-overlay" id="memberPanel">
+  <div class="member-panel-card">
+    <button class="member-panel-close" id="memberPanelClose" aria-label="Close Member Panel">&times;</button>
+    <div class="member-panel-grid">
+      <div class="member-panel-sidebar">
+        <div class="member-panel-avatar" id="mPanelAvatar">RN</div>
+        <h3 class="member-panel-name" id="mPanelName">Raghunath N</h3>
+        <span class="member-panel-role" id="mPanelRole">Founder & CEO</span>
+        
+        <div class="member-panel-contact-btns">
+          <a href="https://wa.me/918015432653" target="_blank" class="btn-primary" style="width:100%; justify-content:center; gap:8px;">
+            <span>💬 WhatsApp Direct</span>
+          </a>
+          <a href="mailto:raghunath.n2005@gmail.com" class="btn-secondary" style="width:100%; justify-content:center; gap:8px;">
+            <span>✉️ Direct Email</span>
+          </a>
+        </div>
+      </div>
+      
+      <div class="member-panel-content">
+        <div class="member-panel-section-title">Leadership & Strategic Role</div>
+        <p class="member-panel-bio" id="mPanelBio">Founder and CEO. Raghunath drives FrameSpark's visual direction, brand identity and creative strategy across campaigns, content and web.</p>
+        
+        <div class="member-panel-section-title" style="margin-top:28px;">Portfolio & Strategic Highlights</div>
+        <ul class="member-panel-highlights" id="mPanelHighlights">
+          <li>Brand identity systems & visual guidelines</li>
+          <li>Launch reels & short-form campaigns</li>
+          <li>Product & food photography direction</li>
+        </ul>
+
+        <div class="member-panel-cta-box">
+          <h4>Interested in working with <span id="mPanelCtaName">Raghunath</span>?</h4>
+          <p>Book a direct 15-minute intro call or send an instant project inquiry.</p>
+          <a href="#contact" class="btn-primary" id="mPanelBookBtn">Start a Project →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- INQUIRY DATABASE ADMIN MODAL -->
+<div class="inquiry-modal-overlay" id="inquiryModal">
+  <div class="inquiry-modal-box">
+    <div class="inquiry-modal-header">
+      <h3>📂 Client Inquiries Database</h3>
+      <button class="inquiry-modal-close" id="inquiryCloseBtn">&times;</button>
+    </div>
+    <div class="inquiry-modal-body" id="inquiryListBody">
+      <p style="color:var(--text-3); text-align:center; padding:20px;">No stored customer inquiries yet. Submit a test form to log your first inquiry!</p>
+    </div>
+  </div>
+</div>
+
+<!-- FLOATING QUICK-ACTION WIDGET BAR -->
+<div class="floating-quick-bar">
+  <a href="https://wa.me/918015432653?text=Hi%20FrameSpark%20%E2%80%94%20I'd%20like%20to%20start%20a%20project." target="_blank" rel="noopener" class="quick-widget-btn whatsapp-btn" title="Chat on WhatsApp (+91 8015432653)">
+    <span>💬</span>
+  </a>
+  <a href="#calculator" class="quick-widget-btn estimator-btn" title="Live Cost Estimator">
+    <span>⚡</span>
+  </a>
+  <button class="quick-widget-btn cmd-btn" id="quickCmdBtn" title="Open Command Palette (⌘K)">
+    <span>⌘K</span>
+  </button>
+  <button class="quick-widget-btn top-btn" id="scrollTopBtn" title="Scroll to Top">
+    <span>↑</span>
+  </button>
+</div>
+
+<footer>
+  <div class="container">
+    <!-- LIVE STUDIO TELEMETRY CLOCK WIDGET -->
+    <div class="studio-telemetry-widget">
+      <div class="telemetry-item">
+        <span class="telemetry-dot pulse-emerald"></span>
+        <span class="telemetry-label">STUDIO STATUS</span>
+        <span class="telemetry-val text-emerald">ONLINE · ACCEPTING PROJECTS</span>
+      </div>
+      <div class="telemetry-item">
+        <span class="telemetry-label">LOCAL TIME (IST)</span>
+        <span class="telemetry-val" id="studioClock">13:00:00 IST</span>
+      </div>
+      <div class="telemetry-item">
+        <span class="telemetry-label">LOCATION</span>
+        <span class="telemetry-val">TAMIL NADU, INDIA</span>
+      </div>
+      <div class="telemetry-item">
+        <span class="telemetry-label">LATENCY</span>
+        <span class="telemetry-val text-gold" id="telemetryPing">12 ms</span>
+      </div>
+    </div>
+
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#hero" class="logo" aria-label="FrameSpark Home"><img src="assets/logo.png?v=2" alt="FrameSpark Logo" class="brand-logo-img" style="height:32px;"></a>
+        <p>Digital experiences, technology and creative systems for ambitious businesses worldwide.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Site</h4>
+        <a href="#position">Position</a><a href="#services">Capabilities</a><a href="#work">Work</a><a href="#process">Process</a><a href="#members">Members</a>
+      </div>
+      <div class="footer-col">
+        <h4>More</h4>
+        <a href="#insights">Insights</a><a href="#calculator">Estimator</a><a href="#contact">Contact</a><a href="#faq">FAQ</a>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <a href="mailto:raghunath.n2005@gmail.com">Email Direct</a>
+        <a href="https://wa.me/918015432653" target="_blank" rel="noopener">WhatsApp Direct</a>
+        <a href="tel:+918015432653">+91 8015432653</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span><span class="footer-spark"></span>© 2026 FrameSpark Studio. All rights reserved. UDYAM-TN-27-0117739</span>
+      <div class="legal"><a href="#">Privacy Policy</a><a href="#">Terms</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/glow-cursor.js?v=glow6"></script>
+<script src="js/main.js?v=glow6"></script>
+</body>
+</html>

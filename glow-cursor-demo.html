@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GlowCursor Demo — React Bits Integration</title>
+  <link rel="stylesheet" href="css/style.css?v=glow5">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #050610;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      min-height: 100vh;
+      padding: 40px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .demo-header {
+      text-align: center;
+      max-width: 800px;
+      margin-bottom: 30px;
+    }
+    .demo-header h1 {
+      font-size: 2.2rem;
+      background: linear-gradient(135deg, #67E8F9 0%, #A78BFA 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 10px;
+    }
+    .demo-header p {
+      color: #94a3b8;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 9999px;
+      background: rgba(103, 232, 249, 0.1);
+      border: 1px solid rgba(103, 232, 249, 0.3);
+      color: #67E8F9;
+      font-size: 12px;
+      font-family: monospace;
+      margin-bottom: 12px;
+    }
+    /* The Exact React Bits Container */
+    .glow-cursor-card {
+      position: relative;
+      width: 100%;
+      max-width: 900px;
+      height: 480px;
+      background: #050610;
+      border: 1px solid rgba(103, 232, 249, 0.2);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6), 0 0 40px rgba(103, 232, 249, 0.08);
+      margin-bottom: 30px;
+      cursor: crosshair;
+    }
+    .glow-cursor-card .glow-cursor__canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+    .card-content {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+      user-select: none;
+      text-align: center;
+      padding: 24px;
+    }
+    .card-content h2 {
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+      letter-spacing: -0.02em;
+    }
+    .card-content p {
+      color: #94a3b8;
+      max-width: 460px;
+      font-size: 0.95rem;
+    }
+    .controls-panel {
+      width: 100%;
+      max-width: 900px;
+      background: rgba(15, 23, 42, 0.8);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      padding: 24px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+    .control-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .control-group label {
+      font-size: 12px;
+      font-family: monospace;
+      color: #cbd5e1;
+      display: flex;
+      justify-content: space-between;
+    }
+    .control-group input[type="range"] {
+      width: 100%;
+      accent-color: #67E8F9;
+    }
+    .control-group input[type="color"] {
+      width: 100%;
+      height: 36px;
+      background: transparent;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .btn-nav {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: rgba(103, 232, 249, 0.15);
+      border: 1px solid #67E8F9;
+      color: #67E8F9;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 500;
+      transition: all 0.2s ease;
+    }
+    .btn-nav:hover {
+      background: #67E8F9;
+      color: #050610;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="demo-header">
+    <div class="badge">REACT BITS · GLOW CURSOR</div>
+    <h1>GlowCursor Interactive Showcase</h1>
+    <p>Move your mouse or pointer inside the box below to test the WebGL luminous glowing trail shader.</p>
+  </div>
+
+  <!-- Interactive Container Demo (Matches React Bits Usage Example) -->
+  <div class="glow-cursor-card" id="demoContainer">
+    <canvas id="demoCanvas" class="glow-cursor__canvas"></canvas>
+    <div class="card-content">
+      <h2>Move pointer inside this area</h2>
+      <p>The shader computes 64 smoothed spline points, sRGB luminance, film grain noise, and an energy pulse wave.</p>
+    </div>
+  </div>
+
+  <!-- Live Prop Controls -->
+  <div class="controls-panel">
+    <div class="control-group">
+      <label>Head Color <span id="valColor">#67E8F9</span></label>
+      <input type="color" id="ctrlColor" value="#67e8f9">
+    </div>
+    <div class="control-group">
+      <label>Tail Color <span id="valSecColor">#A78BFA</span></label>
+      <input type="color" id="ctrlSecColor" value="#a78bfa">
+    </div>
+    <div class="control-group">
+      <label>Trail Width: <span id="valWidth">5.5px</span></label>
+      <input type="range" id="ctrlWidth" min="2" max="24" value="5.5" step="0.5">
+    </div>
+    <div class="control-group">
+      <label>Glow Intensity: <span id="valIntensity">0.85</span></label>
+      <input type="range" id="ctrlIntensity" min="0.2" max="3.0" step="0.05" value="0.85">
+    </div>
+    <div class="control-group">
+      <label>Trail Length: <span id="valLength">36</span></label>
+      <input type="range" id="ctrlLength" min="5" max="64" value="36">
+    </div>
+    <div class="control-group">
+      <label>Follow Speed: <span id="valSpeed">0.16</span></label>
+      <input type="range" id="ctrlSpeed" min="0.04" max="0.5" step="0.01" value="0.16">
+    </div>
+  </div>
+
+  <a href="index.html" class="btn-nav">← Back to FrameSpark 2.0 Studio</a>
+
+  <!-- GlowCursor WebGL Script -->
+  <script src="js/glow-cursor.js?v=glow6"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      var container = document.getElementById('demoContainer');
+      var canvas = document.getElementById('demoCanvas');
+
+      // Initialize dedicated container instance with zero circular aura
+      var demoGlow = GlowCursor({
+        canvas: canvas,
+        container: container,
+        color: '#67E8F9',
+        secondaryColor: '#A78BFA',
+        trailLength: 30,
+        trailWidth: 4.5,
+        trailTaper: 0.85,
+        followSpeed: 0.18,
+        glowIntensity: 0.5,
+        glowSpread: 0.45,
+        hotspot: 0.2,
+        brightness: 0.9,
+        opacity: 0.85,
+        pulseSpeed: 0.6,
+        noiseStrength: 0.015,
+        idleFade: true,
+        idleTimeout: 350,
+        fadeDuration: 350,
+        blendMode: 'screen'
+      });
+
+      // Bind controls
+      function bind(id, prop, unit, format) {
+        var el = document.getElementById(id);
+        var label = document.getElementById('val' + id.replace('ctrl', ''));
+        el.addEventListener('input', function(e) {
+          var val = e.target.value;
+          if (format === 'num') val = parseFloat(val);
+          if (label) label.textContent = e.target.value + (unit || '');
+          var update = {};
+          update[prop] = val;
+          demoGlow.updateConfig(update);
+        });
+      }
+
+      bind('ctrlColor', 'color');
+      bind('ctrlSecColor', 'secondaryColor');
+      bind('ctrlWidth', 'trailWidth', 'px', 'num');
+      bind('ctrlIntensity', 'glowIntensity', '', 'num');
+      bind('ctrlLength', 'trailLength', '', 'num');
+      bind('ctrlSpeed', 'followSpeed', '', 'num');
+    });
+  </script>
+</body>
+</html>

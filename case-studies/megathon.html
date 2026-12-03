@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Megathon // Yuva’26 Platform Case Study — FrameSpark</title>
+<meta name="description" content="Detailed case study outlining how FrameSpark designed and engineered the futuristic Megathon // Yuva’26 36-hour arena hackathon platform for SRM Institute of Science and Technology.">
+<link rel="canonical" href="https://framespark.studio/case-studies/megathon.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<script>
+  (function() {
+    var savedTheme = localStorage.getItem('theme') || 'dark';
+    document.documentElement.setAttribute('data-theme', savedTheme);
+  })();
+</script>
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to content</a>
+
+<!-- GLOW CURSOR (REACT BITS) -->
+<canvas id="glowCursorCanvas" class="glow-cursor__canvas glow-cursor--fullscreen" aria-hidden="true"></canvas>
+
+<!-- NAV -->
+<header id="header">
+  <div class="container nav-inner">
+    <a href="../index.html" class="logo" aria-label="FrameSpark Home"><img src="../assets/logo.png" alt="FrameSpark Logo" class="brand-logo-img"></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#services">Services</a>
+      <a href="../index.html#process">Process</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#members">Members</a>
+      <a href="../index.html#insights">Insights</a>
+    </nav>
+    <div class="nav-right">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" data-cursor="THEME">
+        <svg class="moon-icon" viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        <svg class="sun-icon" viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+      </button>
+      <div class="magnetic-wrap">
+        <a href="../index.html#contact" class="nav-cta">Start a Project</a>
+      </div>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="../index.html#work">Work</a>
+  <a href="../index.html#services">Services</a>
+  <a href="../index.html#process">Process</a>
+  <a href="../index.html#about">About</a>
+  <a href="../index.html#members">Members</a>
+  <a href="../index.html#contact">Contact</a>
+  <div class="mobile-menu-social">
+    <a href="#">Instagram</a><a href="#">LinkedIn</a><a href="https://wa.me/918015432653">WhatsApp</a>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- CASE STUDY HERO -->
+  <section class="subpage-hero">
+    <div class="container">
+      <a href="../index.html#work" class="subpage-back" data-cursor="BACK">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        Back to Work
+      </a>
+      <div style="display:inline-flex; align-items:center; gap:8px; margin-bottom:12px; font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.15em; color:var(--accent);">
+        <span>● LIVE ARENA PLATFORM</span>
+        <span>//</span>
+        <span>SRM TIRUCHIRAPPALLI</span>
+      </div>
+      <h1 class="subpage-title">Engineering the Megathon // Yuva’26 Platform</h1>
+      <p class="subpage-lead">A futuristic, high-performance cyber arena platform built for SRM Institute of Science and Technology to power real-time challenge matrices, interactive HUD telemetry, and registrations for thousands of global hackers.</p>
+      
+      <div class="subpage-meta-grid">
+        <div class="subpage-meta-item">
+          <h5>Client</h5>
+          <p>SRM IST / Yuva’26</p>
+        </div>
+        <div class="subpage-meta-item">
+          <h5>Services</h5>
+          <p>Cyber UI/UX, React HUD Engine</p>
+        </div>
+        <div class="subpage-meta-item">
+          <h5>Timeline</h5>
+          <p>8 Weeks (2026)</p>
+        </div>
+        <div class="subpage-meta-item">
+          <h5>Project Link</h5>
+          <p><a href="https://megathon-flame.vercel.app/" target="_blank" rel="noopener noreferrer" style="color:var(--accent); font-weight:600;">megathon-flame.vercel.app ↗</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK HERO GRAPHIC -->
+  <div class="container" style="margin-top: -30px; margin-bottom: 60px;">
+    <div style="aspect-ratio: 16/9; width: 100%; border-radius: 4px; border: 1px solid var(--line); background: url('../assets/megathon.jpg') center/cover no-repeat; overflow: hidden; position: relative;">
+      <div style="position: absolute; bottom: 20px; right: 20px; z-index: 2;">
+        <a href="https://megathon-flame.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-primary" style="display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.5);">
+          Launch Live Platform ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- CHALLENGE -->
+  <section class="case-section">
+    <div class="container case-grid-content">
+      <h2 class="case-section-lbl">01. The Challenge</h2>
+      <div class="case-body-text">
+        <p>The annual 36-hour Megathon hackathon at SRM Institute of Science and Technology brings together thousands of top engineers, algorithmic problem-solvers, and system architects. Traditional event landing pages felt generic, static, and disconnected from the technical intensity of competitive engineering.</p>
+        <p>The organizers needed a digital command center that felt alive—capable of organizing deep technical tracks (ACM Systems & Zero-Trust, IEEE Smart Grid Telemetry), distributing digital hacker passes, displaying interactive terminal HUDs, and handling viral registration traffic spikes with zero lag.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRATEGY -->
+  <section class="case-section">
+    <div class="container case-grid-content">
+      <h2 class="case-section-lbl">02. The Strategy</h2>
+      <div class="case-body-text">
+        <p>We established a "Cybernetic Mission Control" theme. Rather than a standard scrolling document, every section is engineered as an interactive node in a larger computational cluster.</p>
+        <p>Our strategy unified the registration pipeline with interactive telemetry: real-time countdown clocks synced to the hackathon kickoff, an in-browser Terminal HUD (<code>[~]</code>) offering hacker command diagnostics, interactive problem statement explorers with requirement specifications, and instant digital hacker pass generation.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESIGN -->
+  <section class="case-section">
+    <div class="container case-grid-content">
+      <h2 class="case-section-lbl">03. The Design</h2>
+      <div class="case-body-text">
+        <p>We composed a high-contrast dark obsidian canvas (<code>#050505</code>) ignited by electric lime accents (<code>#C8F135</code>) and cyan signal indicators. The visual focal point is an animated Synaptic Intelligence Core with rotating radar geometry, symbolizing the neural convergence of software and hardware builders.</p>
+        <p>We paired the modern technical monospace typeface <strong>JetBrains Mono</strong> with bold display headings (<em>"CREATE WHAT'S NEXT."</em>). Micro-interactions—from sound-enabled cyber clicks to real-time cluster telemetry badges—deliver an unforgettable sci-fi aesthetic.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEVELOPMENT -->
+  <section class="case-section">
+    <div class="container case-grid-content">
+      <h2 class="case-section-lbl">04. The Dev</h2>
+      <div class="case-body-text">
+        <p>The architecture was engineered using <strong>React 18</strong> with lightweight canvas drawing loops for particle mesh networks, avoiding heavy rendering overhead. Automated CDN fallbacks ensure 100% asset availability across distributed networks.</p>
+        <p>A reactive state engine coordinates problem statement filtering across multiple specialized collegiate chapters (ACM, IEEE), while local storage caches user interactions and terminal preferences. Sub-second initial paints guarantee seamless performance on mobile and desktop devices alike.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section class="case-section">
+    <div class="container case-grid-content">
+      <h2 class="case-section-lbl">05. The Results</h2>
+      <div class="case-body-text">
+        <p>The Megathon // Yuva’26 platform established a new benchmark for collegiate tech events in India, driving unprecedented engagement and record-setting participant registrations.</p>
+        
+        <div class="case-metric-box">
+          <div class="case-metric">
+            <div class="case-metric-num">5,000+</div>
+            <div class="case-metric-lbl">Hacker Registrations</div>
+          </div>
+          <div class="case-metric">
+            <div class="case-metric-num">36h</div>
+            <div class="case-metric-lbl">Arena Duration</div>
+          </div>
+          <div class="case-metric">
+            <div class="case-metric-num">100%</div>
+            <div class="case-metric-lbl">Platform Uptime</div>
+          </div>
+        </div>
+
+        <h4>Organizing Committee Feedback</h4>
+        <blockquote>
+          "FrameSpark created an absolute masterpiece for Megathon. The cybernetic aesthetic, interactive HUD, and seamless challenge explorer completely blew our participants and sponsors away."
+          <cite style="display: block; margin-top: 10px; font-size: 13.5px; color: var(--text-3); font-style: normal;">— Lead Technical Convener, Yuva’26 Organizing Committee, SRM IST</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CALLOUT -->
+  <section class="final-cta">
+    <div class="container">
+      <h2>Ready to build what’s next?</h2>
+      <p>Explore the live Megathon platform or partner with FrameSpark to design and build world-class digital experiences for your brand.</p>
+      <div class="hero-ctas" style="justify-content: center; margin-top: 40px;">
+        <div class="magnetic-wrap">
+          <a href="https://megathon-flame.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-primary">Visit Live Platform ↗</a>
+        </div>
+        <div class="magnetic-wrap">
+          <a href="../index.html#contact" class="btn-secondary">Start a Project with Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-bottom">
+      <span><span class="footer-spark"></span>© 2026 FrameSpark. All rights reserved.</span>
+      <div class="legal"><a href="#">Privacy Policy</a><a href="#">Terms</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

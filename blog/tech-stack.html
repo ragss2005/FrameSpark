@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Choosing the right stack for a business, not a resume — FrameSpark</title>
+<meta name="description" content="Explore why lightweight, reliable development choices outperform over-engineered trendy technologies for business products.">
+<link rel="canonical" href="https://framespark.studio/blog/tech-stack.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<script>
+  (function() {
+    var savedTheme = localStorage.getItem('theme') || 'dark';
+    document.documentElement.setAttribute('data-theme', savedTheme);
+  })();
+</script>
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to content</a>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"><span id="cursorText"></span></div>
+
+<!-- NAV -->
+<header id="header">
+  <div class="container nav-inner">
+    <a href="../index.html" class="logo"><span class="dot"></span>FrameSpark</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#services">Services</a>
+      <a href="../index.html#process">Process</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#members">Members</a>
+      <a href="../index.html#insights">Insights</a>
+    </nav>
+    <div class="nav-right">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" data-cursor="THEME">
+        <svg class="moon-icon" viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        <svg class="sun-icon" viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+      </button>
+      <div class="magnetic-wrap">
+        <a href="../index.html#contact" class="nav-cta">Start a Project</a>
+      </div>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="../index.html#work">Work</a>
+  <a href="../index.html#services">Services</a>
+  <a href="../index.html#process">Process</a>
+  <a href="../index.html#about">About</a>
+  <a href="../index.html#members">Members</a>
+  <a href="../index.html#contact">Contact</a>
+  <div class="mobile-menu-social">
+    <a href="#">Instagram</a><a href="#">LinkedIn</a><a href="https://wa.me/1234567890">WhatsApp</a>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- BLOG HERO -->
+  <section class="subpage-hero">
+    <div class="container">
+      <a href="index.html" class="subpage-back" data-cursor="BACK">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        Back to Insights
+      </a>
+      <h1 class="subpage-title">Choosing the right stack for a business, not a resume</h1>
+      <p class="subpage-lead">A frank analysis of the costs of tech over-engineering, framework maintenance, and why standard stable nodes win client revenue.</p>
+      
+      <div class="subpage-meta-grid" style="grid-template-columns: repeat(3, 1fr);">
+        <div class="subpage-meta-item">
+          <h5>Category</h5>
+          <p>Development Stack</p>
+        </div>
+        <div class="subpage-meta-item">
+          <h5>Read Time</h5>
+          <p>8 Min Read</p>
+        </div>
+        <div class="subpage-meta-item">
+          <h5>Published</h5>
+          <p>August 28, 2026</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTENT -->
+  <section class="blog-content">
+    <div class="container">
+      <article class="blog-content-inner">
+        <p>A major risk in modern web engineering is selecting technologies based on what is trendy on developer forums rather than what fits the business scope. Teams routinely over-engineer products, adding structural layers of databases and frameworks that increase maintenance fees, complicate setups, and slow down load speeds.</p>
+        <p>Before launching your next build, evaluate the direct business tradeoffs of your stack selection.</p>
+
+        <h3>1. The Client-Side Rendering Trap</h3>
+        <p>Using complex single-page app (SPA) configurations to build a standard marketing website is one of the most common over-engineering errors. Loading massive React or Next.js bundles on the client-side just to display static text and image blocks leads to slow speeds, particularly on low-tier mobile devices.</p>
+        <p>If you don't require real-time user-to-user interactions or complex dashboard state updates, keep it simple. Standard static HTML files combined with modular CSS/JS deliver 100/100 performance scores and crawl perfectly for search engine indexing without requiring continuous build pipelines.</p>
+
+        <blockquote>
+          "Your customers care about how fast your page loads and how easily they can purchase, not whether you used the newest beta features of a frontend framework."
+        </blockquote>
+
+        <h3>2. Database and Backend Overhead</h3>
+        <p>Many startups choose complex NoSQL or distributed database servers because they expect "infinite scale" from day one. In reality, NoSQL databases often make standard relational queries (like connecting user profiles to invoice histories) slow and complicated.</p>
+        <p>For 99% of business applications, a standard relational database like <strong>PostgreSQL</strong> or <strong>MySQL</strong> provides excellent speed, strict schema security, and cheap hosting. It is far better to build on a simple relational setup that handles your first 100,000 customers than to spend weeks designing distributed data nodes you may never need.</p>
+
+        <h3>3. Our Tech Selection Philosophy</h3>
+        <p>We choose technologies using three core guidelines:</p>
+        <ol>
+          <li><strong>Relational DBs (PostgreSQL):</strong> Structured schemas reduce data bugs.</li>
+          <li><strong>Lightweight Scripts:</strong> Keep your client-side JavaScript minimal to prevent visual lag on mobile devices.</li>
+          <li><strong>TypeScript:</strong> Add scale security to API schemas.</li>
+        </ol>
+        <p>Build with reliable, proven tech. It minimizes maintenance costs, makes it easy to hire developers, and keeps your software running smoothly for years to come.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="final-cta" style="border-top: 1px solid var(--line);">
+    <div class="container">
+      <h2>Need a stable web architecture?</h2>
+      <p>Let's consult on your tech stack options and build a lightweight, fast, and scalable digital product that serves your business goals.</p>
+      <div class="hero-ctas" style="justify-content: center; margin-top: 40px;">
+        <div class="magnetic-wrap">
+          <a href="../index.html#contact" class="btn-primary">Start a Project</a>
+        </div>
+        <div class="magnetic-wrap">
+          <a href="index.html" class="btn-secondary">View More Articles</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-bottom">
+      <span><span class="footer-spark"></span>© 2026 FrameSpark. All rights reserved.</span>
+      <div class="legal"><a href="#">Privacy Policy</a><a href="#">Terms</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

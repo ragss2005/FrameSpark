@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Orbit Platform Case Study — FrameSpark</title>
+<meta name="description" content="Detailed case study outlining how FrameSpark redesigned and developed the Orbit SaaS Analytics Platform dashboard for increased user retention.">
+<link rel="canonical" href="https://framespark.studio/case-studies/orbit.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<script>
+  (function() {
+    var savedTheme = localStorage.getItem('theme') || 'dark';
+    document.documentElement.setAttribute('data-theme', savedTheme);
+  })();
+</script>
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to content</a>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"><span id="cursorText"></span></div>
+
+<!-- NAV -->
+<header id="header">
+  <div class="container nav-inner">
+    <a href="../index.html" class="logo" aria-label="FrameSpark Home"><img src="../assets/logo.png" alt="FrameSpark Logo" class="brand-logo-img"></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#services">Services</a>
+      <a href="../index.html#process">Process</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#members">Members</a>
+      <a href="../index.html#insights">Insights</a>
+    </nav>
+    <div class="nav-right">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" data-cursor="THEME">
+        <svg class="moon-icon" viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        <svg class="sun-icon" viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+      </button>
+      <div class="magnetic-wrap">
+        <a href="../index.html#contact" class="nav-cta">Start a Project</a>
+      </div>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="../index.html#work">Work</a>
+  <a href="../index.html#services">Services</a>
+  <a href="../index.html#process">Process</a>
+  <a href="../index.html#about">About</a>
+  <a href="../index.html#members">Members</a>
+  <a href="../index.html#contact">Contact</a>
+  <div class="mobile-menu-social">
+    <a href="#">Instagram</a><a href="#">LinkedIn</a><a href="https://wa.me/1234567890">WhatsApp</a>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- CASE STUDY HERO -->
+  <section class="subpage-hero">
+    <div class="container">
+      <a href="../index.html#work" class="subpage-back" data-cursor="BACK">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        Back to Work
+      </a>
+      <h1 class="subpage-title">Redesigning the Orbit SaaS Dashboard</h1>
+      <p class="subpage-lead">A conceptual overhaul of workspace layouts and analytics visualizers to simplify telemetry mapping for over 50,000 developers.</p>
+      
+      <div class="subpage-meta-grid">
+        <div class="subpage-meta-item">
+          <h5>Client</h5>
+          <p>Orbit Analytics Co.</p>
+        </div>
+        <div class="subpage-meta-item">
+          <h5>Services</h5>
+          <p>UX/UI, Dev Integration</p>
+        </div>
+        <div class="subpage-meta-item">
+          <h5>Timeline</h5>
+          <p>12 Weeks (2026)</p>
+        </div>
+        <div class="subpage-meta-item">
+          <h5>Project Type</h5>
+          <p>Web SaaS Platform</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK HERO GRAPHIC -->
+  <div class="container" style="margin-top: -30px; margin-bottom: 60px;">
+    <div style="aspect-ratio: 16/9; width: 100%; border-radius: 4px; border: 1px solid var(--line); background: url('../assets/orbit.jpg') center/cover no-repeat; overflow: hidden;"></div>
+  </div>
+
+  <!-- CHALLENGE -->
+  <section class="case-section">
+    <div class="container case-grid-content">
+      <h2 class="case-section-lbl">01. The Challenge</h2>
+      <div class="case-body-text">
+        <p>Orbit Analytics makes high-powered server telemetry APIs, but their user dashboard was causing major customer churn. Developers loved the API features but dropped out during initial workspace setups.</p>
+        <p>Telemetry panels were cluttered, filters reset on refreshing, and the setup guides were represented as blocks of documentation rather than structured interactive widgets. The client needed a platform that felt as sleek and modern as their underlying technology.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRATEGY -->
+  <section class="case-section">
+    <div class="container case-grid-content">
+      <h2 class="case-section-lbl">02. The Strategy</h2>
+      <div class="case-body-text">
+        <p>Before designing single pixel layouts, we audited customer session recordings to isolate friction points. We determined that setup failures occurred when users had to copy API tokens and manually paste them back and forth between terminal commands and window forms.</p>
+        <p>Our strategy mapped out a linear, 3-step setup walkthrough that validates keys on the fly. We also partitioned the telemetry layout into customizable widget groups so teams could adjust what metrics they see first depending on their specific tasks (e.g., database performance vs. API response times).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESIGN -->
+  <section class="case-section">
+    <div class="container case-grid-content">
+      <h2 class="case-section-lbl">03. The Design</h2>
+      <div class="case-body-text">
+        <p>We designed a high-contrast dark visual system. By keeping visual weights dark and clean, neon-colored status highlights (Online/Offline alerts) and gradient charts immediately stand out, lowering cognitive load during server incidents.</p>
+        <p>We implemented the monospace typeface <strong>JetBrains Mono</strong> for data rows and tables, ensuring columns align perfectly for fast visual scanning. Smooth micro-animations and status transitions were designed to give immediate feedback when server thresholds update.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEVELOPMENT -->
+  <section class="case-section">
+    <div class="container case-grid-content">
+      <h2 class="case-section-lbl">04. The Dev</h2>
+      <div class="case-body-text">
+        <p>The frontend was structured using <strong>React</strong> and <strong>Next.js</strong>. To manage complex real-time charts without causing browser lag, we skipped heavy SVG libraries in favor of lightweight <strong>HTML5 Canvas API</strong> rendering nodes.</p>
+        <p>We used <strong>TypeScript</strong> to secure data mapping schemas, which cut frontend validation crashes to zero. The platform checks local state configurations, preserving user dashboard preferences (collapsable menus and panels) across sessions via <code>localStorage</code>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section class="case-section">
+    <div class="container case-grid-content">
+      <h2 class="case-section-lbl">05. The Results</h2>
+      <div class="case-body-text">
+        <p>The redesign turned Orbit into actual proof of process. The clean onboarding walkthrough immediately increased user activation metrics, allowing developers to configure server monitoring dashboards with minimal friction.</p>
+        
+        <div class="case-metric-box">
+          <div class="case-metric">
+            <div class="case-metric-num">+34%</div>
+            <div class="case-metric-lbl">Activation Rate</div>
+          </div>
+          <div class="case-metric">
+            <div class="case-metric-num">-40%</div>
+            <div class="case-metric-lbl">Onboarding Churn</div>
+          </div>
+          <div class="case-metric">
+            <div class="case-metric-num">&lt;3m</div>
+            <div class="case-metric-lbl">Setup Duration</div>
+          </div>
+        </div>
+
+        <h4>Client Testimonial</h4>
+        <blockquote>
+          "FrameSpark transformed our complex analytics dashboard into a product our users love. Onboarding dropoffs decreased by 40% in our first month."
+          <cite style="display: block; margin-top: 10px; font-size: 13.5px; color: var(--text-3); font-style: normal;">— Sarah Jenkins, Founder of Orbit SaaS</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CALLOUT -->
+  <section class="final-cta">
+    <div class="container">
+      <h2>Have a project like this in mind?</h2>
+      <p>Let's map out the strategy, design layouts, and custom code to launch your SaaS platform successfully.</p>
+      <div class="hero-ctas" style="justify-content: center; margin-top: 40px;">
+        <div class="magnetic-wrap">
+          <a href="../index.html#contact" class="btn-primary">Start a Project</a>
+        </div>
+        <div class="magnetic-wrap">
+          <a href="../index.html" class="btn-secondary">Back to Homepage</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-bottom">
+      <span><span class="footer-spark"></span>© 2026 FrameSpark. All rights reserved.</span>
+      <div class="legal"><a href="#">Privacy Policy</a><a href="#">Terms</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
